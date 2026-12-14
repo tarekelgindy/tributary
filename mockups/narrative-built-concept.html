@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>How this narrative was built — concept mock · Tributary</title>
+<style>
+  :root { --teal: #1f7a68; --teal-dark: #1f6f5c; --ink: #1a1a1a; --paper: #fcfcfb;
+          --amber: #8a5a06; --amber-bg: #faf3e3; --gray: #666; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: var(--paper);
+         color: var(--ink); margin: 0; line-height: 1.55; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+  .eyebrow { font-family: Verdana, sans-serif; font-size: 0.68rem; letter-spacing: 0.14em;
+             text-transform: uppercase; color: var(--gray); }
+  .eyebrow .mock { background: var(--amber-bg); color: var(--amber); padding: 0.1rem 0.5rem;
+                   border-radius: 3px; margin-left: 0.5rem; }
+  h1 { font-size: 1.9rem; margin: 0.4rem 0 0.2rem; line-height: 1.2; }
+  .event-line { font-size: 1.02rem; color: #333; margin: 0.5rem 0 0; }
+  .meta { font-family: Verdana, sans-serif; font-size: 0.72rem; color: var(--gray); margin-top: 0.4rem; }
+  .lede { font-size: 1.05rem; color: #333; margin: 1.6rem 0 0; font-style: italic; }
+
+  .stage-label { font-family: Verdana, sans-serif; font-size: 0.7rem; letter-spacing: 0.12em;
+                 text-transform: uppercase; color: var(--teal-dark); margin: 2.6rem 0 0.6rem;
+                 display: flex; align-items: center; gap: 0.6rem; }
+  .stage-label::after { content: ""; flex: 1; height: 1px; background: #ddd; }
+  .stage-sub { font-size: 0.92rem; color: var(--gray); margin: -0.2rem 0 0.9rem; }
+
+  .foundation { border: 2px solid var(--ink); border-radius: 6px; padding: 1.1rem 1.3rem; background: #fff; }
+  .foundation h2 { font-family: Verdana, sans-serif; font-size: 0.78rem; letter-spacing: 0.1em;
+                   text-transform: uppercase; margin: 0 0 0.6rem; }
+  .fact { margin: 0.35rem 0; padding-left: 1.4rem; position: relative; font-size: 0.97rem; }
+  .fact::before { content: "✓"; position: absolute; left: 0.1rem; color: var(--teal); font-weight: bold; }
+  .fact .note { color: #999; font-size: 0.8rem; font-family: Verdana, sans-serif; }
+  .unverified { background: var(--amber-bg); border-radius: 4px; padding: 0.7rem 1rem; margin-top: 0.9rem; }
+  .unverified h3 { font-family: Verdana, sans-serif; font-size: 0.68rem; letter-spacing: 0.1em;
+                   text-transform: uppercase; color: var(--amber); margin: 0 0 0.4rem; }
+  .unverified .fact::before { content: "~"; color: var(--amber); }
+  .floor-note { font-size: 0.9rem; color: var(--gray); margin-top: 0.8rem; font-style: italic; }
+
+  .fork-svg { display: block; width: 100%; height: 70px; margin: 0.2rem 0 0; }
+  .questions { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.7rem; }
+  .qcard { border: 1.5px solid var(--teal); border-radius: 6px; padding: 0.6rem 0.75rem; background: #fff; }
+  .qcard .short { font-family: Verdana, sans-serif; font-weight: bold; font-size: 0.78rem;
+                  color: var(--teal-dark); }
+  .qcard .q { font-style: italic; font-size: 0.84rem; color: #333; margin-top: 0.3rem; }
+
+  .build { border: 1px solid #ddd; border-left: 4px solid var(--teal); border-radius: 6px;
+           background: #fff; padding: 1rem 1.2rem; margin: 1rem 0; }
+  .build .bh { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+  .build .short { font-family: Verdana, sans-serif; font-weight: bold; font-size: 0.86rem;
+                  color: var(--teal-dark); }
+  .build .fname { font-family: Verdana, sans-serif; font-size: 0.7rem; color: var(--gray); }
+  .step { margin: 0.7rem 0 0; }
+  .step-label { font-family: Verdana, sans-serif; font-size: 0.64rem; letter-spacing: 0.1em;
+                text-transform: uppercase; color: var(--gray); }
+  .question-text { font-style: italic; font-size: 1rem; }
+  .claim-text { border-left: 3px solid #ccc; padding: 0.2rem 0 0.2rem 0.8rem; font-size: 0.96rem; color: #222; }
+  .carrier-row { font-size: 0.9rem; margin: 0.25rem 0; }
+  .role-chip { font-family: Verdana, sans-serif; font-size: 0.62rem; text-transform: uppercase;
+               letter-spacing: 0.05em; padding: 0.08rem 0.45rem; border-radius: 999px;
+               background: #eaeaea; color: #555; white-space: nowrap; margin-right: 0.35rem; }
+  .role-chip.originator { background: #fad7d1; color: #832018; }
+  .role-chip.early-amplifier { background: #f7e0bb; color: #6a4308; }
+  .role-chip.mass-amplifier { background: #fae7b8; color: #6a4d06; }
+  .role-chip.institutional-adoption { background: #cfe0ee; color: #1b486f; }
+  .role-chip.critic { background: #e2d2ec; color: #4a275a; }
+  .carrier-date { color: #999; font-size: 0.78rem; font-family: Verdana, sans-serif; }
+  .origin-box { background: #f0f7f5; border: 1px solid var(--teal); border-radius: 5px;
+                padding: 0.55rem 0.8rem; font-size: 0.88rem; margin-top: 0.4rem; }
+  .origin-box a { color: var(--teal-dark); font-weight: bold; text-decoration: none; }
+  .origin-box a:hover { text-decoration: underline; }
+  .no-origin { color: #999; font-size: 0.84rem; font-style: italic; margin-top: 0.4rem; }
+  .covered-row { font-size: 0.86rem; margin: 0.25rem 0; color: #444; }
+  .covered-row .sib { font-family: Verdana, sans-serif; font-size: 0.72rem; color: var(--teal-dark);
+                      font-weight: bold; }
+
+  .ledger { border: 2px solid var(--ink); border-radius: 6px; background: #fff; padding: 1.1rem 1.3rem; }
+  .ledger h2 { font-family: Verdana, sans-serif; font-size: 0.78rem; letter-spacing: 0.1em;
+               text-transform: uppercase; margin: 0 0 0.6rem; }
+  .ledger p { margin: 0.5rem 0; font-size: 0.97rem; }
+  .big { font-size: 1.25rem; font-weight: bold; color: var(--teal-dark); }
+  .disagreement { margin: 0.3rem 0; padding-left: 1.3rem; position: relative; font-size: 0.92rem; color: #333; }
+  .disagreement::before { content: "⇄"; position: absolute; left: 0; color: #999; }
+
+  footer { margin-top: 2.5rem; font-family: Verdana, sans-serif; font-size: 0.72rem; color: var(--gray);
+           border-top: 1px solid #ddd; padding-top: 0.8rem; }
+  footer a { color: var(--teal-dark); }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+const DATA = {
+ "event_id": "5b28014bb2d7",
+ "event": "Renee Nicole Good was shot and killed in Minneapolis, Minnesota by an Immigration and Customs Enforcement agent.",
+ "event_date": "2026-01-07",
+ "coverage_as_of": "2026-01-10",
+ "verified": [
+  {
+   "text": "Renee Nicole Good was shot and killed in Minneapolis, Minnesota by an ICE agent",
+   "note": "Core event; confirmed by ICE and multiple news sources"
+  },
+  {
+   "text": "The ICE agent involved was named Jonathan Ross",
+   "note": "Widely reported in news coverage; verifiable against official incident reports"
+  },
+  {
+   "text": "Renee Nicole Good was a U.S. citizen",
+   "note": "Confirmed by family, community sources, and news reporting; verifiable against vital reco…"
+  },
+  {
+   "text": "Good was a mother of three",
+   "note": "Confirmed by family testimony and community sources"
+  },
+  {
+   "text": "The incident occurred one day after approximately 2,000 federal agents were deployed to Minnesota for immigration enforcement",
+   "note": "Timing verifiable against deployment announcements and incident date"
+  },
+  {
+   "text": "A vehicle was involved in the incident (Good's vehicle moved toward the agent)",
+   "note": "Confirmed across all framings; video evidence exists but interpretation is contested"
+  },
+  {
+   "text": "Minneapolis City Council issued a demand that ICE leave the city",
+   "note": "Verifiable against City Council records and statements"
+  }
+ ],
+ "unverified": [
+  {
+   "text": "Good was a poet and caring neighbor",
+   "note": "Supported by community testimony and family accounts but not independently verified again…"
+  },
+  {
+   "text": "Good did not comply with orders from the ICE agent",
+   "note": "Claimed in 'Lawful Self-Defense' framing; disputed or contextualized differently by other…"
+  },
+  {
+   "text": "The agent was positioned in front of the vehicle at the moment of shooting",
+   "note": "Claimed by 'Excessive Use of Force' framing; video evidence exists but positioning and th…"
+  }
+ ],
+ "disagreements": [
+  "Whether the agent's life was objectively threatened by the vehicle's movement in a manner that justified deadly force under law",
+  "Whether the shooting complied with DHS use-of-force policy and established case law on fleeing persons",
+  "Whether the incident was a justified self-defense response or an excessive/unlawful use of force",
+  "Whether political actors on both sides inappropriately weaponized Good's death before investigation concluded",
+  "Whether the mass immigration enforcement surge created dangerous conditions that led to the death of an innocent U.S. citizen"
+ ],
+ "summary": "All framings accept that Renee Nicole Good, a U.S. citizen and mother of three, was shot and killed by ICE agent Jonathan Ross in Minneapolis during a vehicle-involved incident one day after a major federal enforcement deployment. The core disagreement is whether the agent's use of deadly force was legally justified self-defense against an imminent threat, or an excessive/unlawful response to a fleeing person—with secondary disagreements over political exploitation of the death and whether the enforcement surge created dangerous conditions for innocent citizens.",
+ "framings": [
+  {
+   "name": "Lawful Self-Defense",
+   "short": "Officer acted to protect himself",
+   "question": "Was the ICE agent's use of lethal force legally justified as self-defense?",
+   "claim": "ICE agent Jonathan Ross was legally justified in shooting Renee Nicole Good in self-defense after she allegedly weaponized her vehicle against him during a Minneapolis immigration enforcement operation.",
+   "tone": "measured",
+   "carriers": [
+    {
+     "name": "Kristi Noem / DHS",
+     "role": "originator",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "JD Vance / White House",
+     "role": "mass-amplifier",
+     "date": "2026-01-08"
+    },
+    {
+     "name": "Fox News",
+     "role": "mass-amplifier",
+     "date": "2026-01-08"
+    }
+   ],
+   "omissions": [
+    {
+     "what": "DHS's own use-of-force policy language and how the shooting may violate it",
+     "found_in": "Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "Legal precedent (case law) barring deadly force merely to prevent flight or stop a vehicle",
+     "found_in": "Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "Renee Nicole Good's identity as a U.S. citizen, mother, poet, and the irreplaceable human loss",
+     "found_in": "Human Cost / Victim Identity"
+    },
+    {
+     "what": "The broader context that this shooting occurred during a mass enforcement surge targeting immigrant communities",
+     "found_in": "Immigration Enforcement Danger / Chilling Effect"
+    },
+    {
+     "what": "Disputed nature of video evidence and what it actually shows",
+     "found_in": "Excessive Use of Force / Accountability"
+    }
+   ],
+   "trace": {
+    "id": "d94607312091",
+    "anchor": "2026-01-07",
+    "first_author": "",
+    "first_title": "Immigration agent fatally shoots driver in Minneapolis — Live Updates",
+    "n_uses": 15
+   }
+  },
+  {
+   "name": "Excessive Use of Force / Accountability",
+   "short": "Was lethal force lawful or excessive?",
+   "question": "Did the ICE agent's use of lethal force violate established use-of-force law and policy?",
+   "claim": "ICE agent Jonathan Ross's shooting of Renee Nicole Good was an excessive and potentially unlawful use of force that contradicts DHS policy and established legal standards on the use of deadly force against fleeing persons.",
+   "tone": "measured",
+   "carriers": [
+    {
+     "name": "Sahan Journal",
+     "role": "originator",
+     "date": "2026-01-09"
+    },
+    {
+     "name": "Cato Institute",
+     "role": "early-amplifier",
+     "date": "2026-01-10"
+    },
+    {
+     "name": "CBC News",
+     "role": "early-amplifier",
+     "date": "2026-01-10"
+    }
+   ],
+   "omissions": [
+    {
+     "what": "The agent's prior injury from a vehicle and his subjective fear response",
+     "found_in": "Lawful Self-Defense"
+    },
+    {
+     "what": "Renee Nicole Good's identity as a U.S. citizen, mother, poet, and the human dimensions of her death",
+     "found_in": "Human Cost / Victim Identity"
+    },
+    {
+     "what": "How both political parties rapidly weaponized the incident before investigation concluded",
+     "found_in": "Political Weaponization"
+    },
+    {
+     "what": "The systemic enforcement context and chilling effect on immigrant communities",
+     "found_in": "Immigration Enforcement Danger / Chilling Effect"
+    }
+   ],
+   "trace": null
+  },
+  {
+   "name": "Human Cost / Victim Identity",
+   "short": "Who was Renee Nicole Good?",
+   "question": "Who was the person killed, and what does her death mean to those who loved her?",
+   "claim": "Renee Nicole Good, a U.S. citizen, mother of three, and poet, was an irreplaceable human being whose death at the hands of an ICE agent represents a profound personal and community loss beyond its policy dimensions.",
+   "tone": "measured",
+   "carriers": [
+    {
+     "name": "Minnesota Star Tribune",
+     "role": "originator",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "CNN",
+     "role": "mass-amplifier",
+     "date": "2026-01-08"
+    },
+    {
+     "name": "CBS News",
+     "role": "mass-amplifier",
+     "date": "2026-01-08"
+    }
+   ],
+   "omissions": [
+    {
+     "what": "The legal and factual dispute over whether the shooting was lawful self-defense or excessive force",
+     "found_in": "Lawful Self-Defense; Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "DHS use-of-force policy, case law on fleeing persons, and expert assessments of the video",
+     "found_in": "Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "The agent's prior vehicle injury and subjective fear",
+     "found_in": "Lawful Self-Defense"
+    },
+    {
+     "what": "How political actors on both sides weaponized Good's death for partisan purposes",
+     "found_in": "Political Weaponization"
+    },
+    {
+     "what": "The systemic enforcement surge context and whether this death was predictable consequence of policy",
+     "found_in": "Immigration Enforcement Danger / Chilling Effect"
+    }
+   ],
+   "trace": null
+  },
+  {
+   "name": "Political Weaponization",
+   "short": "Who is exploiting this death?",
+   "question": "How are political actors on both sides using Good's death to advance pre-existing agendas?",
+   "claim": "Both the Trump administration and Democratic opponents rapidly weaponized the shooting of Renee Nicole Good — the White House to justify its Minneapolis immigration surge, Democrats to mobilize opposition — before any independent investigation concluded.",
+   "tone": "measured",
+   "carriers": [
+    {
+     "name": "NPR",
+     "role": "early-amplifier",
+     "date": "2026-01-08"
+    },
+    {
+     "name": "Rep. Alexandria Ocasio-Cortez",
+     "role": "mass-amplifier",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "CNBC Politics",
+     "role": "early-amplifier",
+     "date": "2026-01-08"
+    }
+   ],
+   "omissions": [
+    {
+     "what": "The factual dispute about what the video shows and whether the shooting was lawful self-defense",
+     "found_in": "Lawful Self-Defense; Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "DHS use-of-force policy, case law, and expert legal assessments of the shooting",
+     "found_in": "Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "Renee Nicole Good's identity as a U.S. citizen, mother, poet, and the irreplaceable human loss",
+     "found_in": "Human Cost / Victim Identity"
+    },
+    {
+     "what": "The systemic enforcement surge context and genuine community safety concerns",
+     "found_in": "Immigration Enforcement Danger / Chilling Effect"
+    },
+    {
+     "what": "The agent's prior injury and subjective fear response",
+     "found_in": "Lawful Self-Defense"
+    }
+   ],
+   "trace": null
+  },
+  {
+   "name": "Immigration Enforcement Danger / Chilling Effect",
+   "short": "Is ICE terrorizing communities?",
+   "question": "Does this shooting reveal that the Trump administration's immigration surge poses a lethal danger to ordinary U.S. residents and bystanders?",
+   "claim": "The killing of Renee Nicole Good by an ICE agent demonstrates that the Trump administration's Minneapolis immigration enforcement surge creates conditions in which innocent U.S. citizens can be killed, chilling civic life in targeted communities.",
+   "tone": "alarmed",
+   "carriers": [
+    {
+     "name": "ABC News",
+     "role": "early-amplifier",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "Minneapolis City Council",
+     "role": "institutional-adoption",
+     "date": "2026-01-07"
+    },
+    {
+     "name": "Rolling Stone",
+     "role": "mass-amplifier",
+     "date": "2026-01-08"
+    }
+   ],
+   "omissions": [
+    {
+     "what": "The specific conduct of the individual agent and the self-defense question",
+     "found_in": "Lawful Self-Defense; Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "DHS use-of-force policy language and legal standards for use of force against fleeing persons",
+     "found_in": "Excessive Use of Force / Accountability"
+    },
+    {
+     "what": "The agent's prior vehicle injury and subjective fear response",
+     "found_in": "Lawful Self-Defense"
+    },
+    {
+     "what": "Renee Nicole Good's full identity as a poet, mother, and community member beyond her role as a casualty of enforcement",
+     "found_in": "Human Cost / Victim Identity"
+    },
+    {
+     "what": "How both political parties weaponized the incident for partisan purposes",
+     "found_in": "Political Weaponization"
+    }
+   ],
+   "trace": {
+    "id": "2fe044150157",
+    "anchor": "2026-01-11",
+    "first_author": "CNN staff",
+    "first_title": "Anti-ICE protests held across US after agent's fatal shooting of a woman in Min…",
+    "n_uses": 13
+   }
+  }
+ ],
+ "ledger": {
+  "n_framings": 5,
+  "n_verified": 7,
+  "n_unverified": 3,
+  "n_disagreements": 5,
+  "omission_links": 24,
+  "covered_links": 24,
+  "n_carriers": 15,
+  "bridges": []
+ },
+ "site": "https://tributary.tools",
+ "generated": "2026-12-13"
+};
+
+const esc = s => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+function forkSvg(n) {
+  // Decorative connectors: one stem fanning into n branches (pure geometry,
+  // no labels — the question cards below carry the content).
+  const w = 980, h = 70, x0 = w / 2;
+  const xs = Array.from({length: n}, (_, i) => (w / n) * (i + 0.5));
+  const paths = xs.map(x =>
+    `<path d="M ${x0} 4 C ${x0} 40, ${x} 30, ${x} ${h - 4}" fill="none" stroke="#1f7a68" stroke-width="2" opacity="0.75"/>`
+  ).join('');
+  return `<svg class="fork-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>`;
+}
+
+function render() {
+  const d = DATA, L = d.ledger;
+  const traceUrl = id => `${d.site}/fingerprint_viewer.html?load=gallery/traces/${id}.json`;
+  const eventUrl = `${d.site}/fingerprint_viewer.html?load=gallery/events/${d.event_id}.json`;
+
+  const foundation = `
+    <div class="stage-label">Stage 1 · The shared foundation</div>
+    <div class="stage-sub">Before the narratives diverge, every one of them is built on the same floor.</div>
+    <div class="foundation">
+      <h2>Every framing accepts all of this</h2>
+      ${d.verified.map(f => `<div class="fact">${esc(f.text)}${f.note ? ` <span class="note">(${esc(f.note)})</span>` : ''}</div>`).join('')}
+      <div class="unverified">
+        <h3>Repeated by all ${esc(String(L.n_framings))} framings — still unverified</h3>
+        ${d.unverified.map(f => `<div class="fact">${esc(f.text)}${f.note ? ` <span class="note">(${esc(f.note)})</span>` : ''}</div>`).join('')}
+      </div>
+      <div class="floor-note">If you only read one framing's coverage, you still got every line above. The floor is common property.</div>
+    </div>`;
+
+  const fork = `
+    <div class="stage-label">Stage 2 · The fork</div>
+    <div class="stage-sub">The same facts, ${esc(String(L.n_framings))} different questions. A framing is the question it asks — not a side.</div>
+    ${forkSvg(d.framings.length)}
+    <div class="questions">
+      ${d.framings.map(f => `<div class="qcard"><div class="short">${esc(f.short)}</div><div class="q">${esc(f.question)}</div></div>`).join('')}
+    </div>`;
+
+  const builds = `
+    <div class="stage-label">Stage 3 · The build</div>
+    <div class="stage-sub">How each question hardened into a claim, who built it, where its phrasing came from — and which <em>sibling framing</em> carries what it leaves out.</div>
+    ${d.framings.map(f => `
+      <div class="build">
+        <div class="bh"><span class="short">${esc(f.short)}</span><span class="fname">${esc(f.name)}${f.tone ? ' · tone: ' + esc(f.tone) : ''}</span></div>
+        <div class="step"><span class="step-label">The question</span><div class="question-text">${esc(f.question)}</div></div>
+        <div class="step"><span class="step-label">…hardens into a claim</span><div class="claim-text">${esc(f.claim)}</div></div>
+        <div class="step"><span class="step-label">Built by</span>
+          ${f.carriers.map(c => `<div class="carrier-row"><span class="role-chip ${esc(c.role)}">${esc(c.role)}</span><strong>${esc(c.name)}</strong> <span class="carrier-date">${esc(c.date)}</span></div>`).join('')}
+        </div>
+        <div class="step"><span class="step-label">Where the phrasing came from</span>
+          ${f.trace ? `<div class="origin-box">First recorded use <strong>${esc(f.trace.anchor)}</strong>${f.trace.first_author || f.trace.first_title ? ` — ${esc(f.trace.first_author)}${f.trace.first_author && f.trace.first_title ? ', ' : ''}${esc(f.trace.first_title)}` : ''} · ${esc(String(f.trace.n_uses))} recorded uses · <a href="${esc(traceUrl(f.trace.id))}" target="_blank" rel="noopener">open the origin trace ↗</a></div>`
+                    : `<div class="no-origin">No origin trace yet — one can be requested from the event page.</div>`}
+        </div>
+        <div class="step"><span class="step-label">What it leaves out — covered by its siblings</span>
+          ${f.omissions.map(o => `<div class="covered-row">${esc(o.what)} <span class="sib">→ ${esc(o.found_in || '?')}</span></div>`).join('')}
+        </div>
+      </div>`).join('')}`;
+
+  const bridgeLine = L.bridges.length
+    ? `<strong>${esc(String(L.bridges.length))}</strong> carrier${L.bridges.length === 1 ? '' : 's'} build${L.bridges.length === 1 ? 's' : ''} more than one framing (${L.bridges.map(esc).join(', ')}).`
+    : `<strong>Zero</strong> of the ${esc(String(L.n_carriers))} recorded carriers appears in more than one framing — in this event the builders are siloed, and the common ground lives in the <em>facts</em>, not the <em>voices</em>.`;
+
+  const ledger = `
+    <div class="stage-label">Stage 4 · The commonality ledger</div>
+    <div class="ledger">
+      <h2>What the ${esc(String(L.n_framings))} narratives share</h2>
+      <p><span class="big">${esc(String(L.n_verified))}</span> verified facts accepted by every framing ·
+         <span class="big">${esc(String(L.n_unverified))}</span> more claims repeated by every framing (unverified) ·
+         <span class="big">${esc(String(L.covered_links))} of ${esc(String(L.omission_links))}</span> recorded gaps in one framing are covered by a sibling — together they see what none sees alone.</p>
+      <p>${bridgeLine}</p>
+      <h2 style="margin-top:1rem;">Where they genuinely part</h2>
+      ${d.disagreements.map(x => `<div class="disagreement">${esc(x)}</div>`).join('')}
+      <p style="color:#555; font-size:0.9rem; font-style:italic;">Mostly questions of judgment — justification, policy, motive — resting on the unverified factual hinges above, not on different accounts of what happened.</p>
+    </div>`;
+
+  document.getElementById('app').innerHTML = `
+    <div class="eyebrow">Tributary · How this narrative was built<span class="mock">concept mock — real published data</span></div>
+    <h1>One event. ${esc(String(L.n_framings))} narratives. The same floor.</h1>
+    <div class="event-line">${esc(d.event)}</div>
+    <div class="meta">Event date ${esc(d.event_date)} · coverage captured as of ${esc(d.coverage_as_of)} · <a href="${esc(eventUrl)}" target="_blank" rel="noopener" style="color:var(--teal-dark);">full event analysis ↗</a></div>
+    <p class="lede">This page reads bottom-up: it starts from what every narrative shares, and only then shows how each was built.</p>
+    ${foundation}${fork}${builds}${ledger}
+    <footer>Concept mock generated ${esc(d.generated)} from published JSON (event ${esc(d.event_id)} + its joined origin traces) by mockups/build_narrative_concept.py — no content was hand-written.
+    All counts are computed from the data. · <a href="${esc(d.site)}" target="_blank" rel="noopener">tributary.tools</a></footer>`;
+}
+render();
+</script>
+</body>
+</html>
