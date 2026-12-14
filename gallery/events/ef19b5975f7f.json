@@ -1,0 +1,1754 @@
+{
+  "is_event_analysis": true,
+  "analysis_id": "ef19b5975f7f",
+  "event": "Nvidia reduced CEO Jensen Huang's salary to $1 annually while the company disclosed it is subject to multiple regulatory investigations.",
+  "event_date": "2024-01-01",
+  "event_date_basis": "stated in description; within coverage horizon (year precision)",
+  "coverage_as_of": "2026-12-13",
+  "source_urls": [],
+  "created_at": "2026-12-14T22:07:41.917019+00:00",
+  "shared_foundation": {
+    "verified_facts": [
+      {
+        "fact_id": "70c996faac1b",
+        "statement": "Nvidia CEO Jensen Huang's salary was reduced to $1 annually",
+        "verified": true,
+        "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=DEF14A&dateb=&owner=exclude&count=100",
+        "note": "Disclosed in proxy filings; specific effective date and board vote details require SEC filing verification",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148925+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "034b99970980",
+        "statement": "Nvidia disclosed it is subject to multiple regulatory investigations",
+        "verified": true,
+        "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=exclude&count=100",
+        "note": "Disclosed in 10-K/10-Q filings; specific agencies and investigation scopes detailed in SEC documents",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148968+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "c630dc83c8c0",
+        "statement": "Nvidia filed a delayed 10-Q with material-weakness disclosures in internal controls",
+        "verified": true,
+        "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-Q&dateb=&owner=exclude&count=100",
+        "note": "SEC filing record; specific delay timeline and weakness categories require document review",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148976+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "bd3a0aeeaf07",
+        "statement": "Shareholder lawsuits were filed against Nvidia related to governance and disclosure issues",
+        "verified": true,
+        "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=&dateb=&owner=exclude&count=100",
+        "note": "Public litigation records; specific claims and defendants require court docket verification",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148981+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "unverified_shared_claims": [
+      {
+        "fact_id": "3d5c64f807e7",
+        "statement": "Nvidia's export-control procedures failed to prevent restricted chips from reaching China",
+        "verified": false,
+        "source_url": "",
+        "note": "Alleged in multiple framings but requires confirmation of specific shipments, regulatory findings, or court documents; investigations may be ongoing",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148987+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "253d410cf9cf",
+        "statement": "Jensen Huang has a relationship with a suspected Chinese intelligence asset",
+        "verified": false,
+        "source_url": "",
+        "note": "Claimed in 'National Security Risk' framing; requires identification of the specific individual and verification of intelligence assessment or public reporting",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148991+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "dd5328ef9374",
+        "statement": "The White House lobbied for Huang's reinstatement",
+        "verified": false,
+        "source_url": "",
+        "note": "Claimed in 'Corporate Governance Failure' framing; requires documented evidence of direct White House intervention",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.148996+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "b511164b73ce",
+        "statement": "Nvidia established a new board-level national-security committee and hired a chief compliance officer",
+        "verified": false,
+        "source_url": "",
+        "note": "Claimed in 'National Security Reform' framing; requires verification in proxy filings or press releases with specific dates and titles",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.149000+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "a2c254d009c6",
+        "statement": "Jensen Huang's net worth is approximately $111 billion",
+        "verified": false,
+        "source_url": "",
+        "note": "Cited in 'Billionaire Accountability Theater' framing; real-time wealth figures fluctuate and require current source verification",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:07:33.149004+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "points_of_disagreement": [
+      "Whether Nvidia's compliance failures pose a direct national security threat or are primarily a corporate governance/internal-control issue",
+      "Whether the $1 salary represents meaningful accountability or is purely symbolic theater with no substantive impact",
+      "Whether Nvidia is undertaking genuine structural reform or merely performing optics-driven gestures",
+      "Whether the board's actions (retaining Huang, imposing the $1 salary) reflect appropriate accountability or structural failure to constrain founder-billionaires",
+      "Whether the regulatory investigations and disclosure failures are evidence of systemic export-control breakdown or isolated compliance lapses"
+    ],
+    "disagreements_detail": [
+      {
+        "statement": "Does Nvidia's export-control failure constitute a direct national security threat to U.S. AI leadership?",
+        "between": [
+          "National Security Risk",
+          "Corporate Governance Failure"
+        ]
+      },
+      {
+        "statement": "Is the $1 salary a meaningful penalty or purely a public-relations gesture?",
+        "between": [
+          "Symbolic Accountability",
+          "National Security Reform / Compliance Pivot"
+        ]
+      },
+      {
+        "statement": "Has Nvidia undertaken genuine structural reform or only cosmetic changes?",
+        "between": [
+          "Symbolic Accountability",
+          "National Security Reform / Compliance Pivot"
+        ]
+      },
+      {
+        "statement": "Does the board's retention of Huang reflect appropriate accountability or structural failure to constrain billionaire founders?",
+        "between": [
+          "Corporate Governance Failure",
+          "Billionaire Accountability Theater"
+        ]
+      },
+      {
+        "statement": "Are the regulatory investigations evidence of systemic export-control breakdown or isolated compliance lapses?",
+        "between": [
+          "National Security Risk",
+          "National Security Reform / Compliance Pivot"
+        ]
+      }
+    ],
+    "summary": "All framings accept that Nvidia reduced Huang's salary to $1, disclosed regulatory investigations and material-control weaknesses, and faced shareholder litigation\u2014but they radically diverge on whether these facts signal a national security crisis, a governance failure, a genuine compliance overhaul, or structural billionaire impunity. The shared ground is the concrete disclosure and action; the disagreement is entirely about causation, severity, and adequacy of response."
+  },
+  "framings": [
+    {
+      "framing_id": "2199bbee",
+      "name": "National Security Risk",
+      "short_label": "Chips reached China's military",
+      "question": "Did Nvidia's conduct \u2014 and Huang's personal relationships \u2014 enable advanced AI chips to reach China and compromise U.S. national security?",
+      "key_claim": "Nvidia's export-control failures and Huang's ties to a suspected Chinese intelligence asset allowed restricted AI chips to flow to China, posing a direct national security threat.",
+      "traceable_claim": "Nvidia's export-control failures and Jensen Huang's personal relationships enabled the diversion of restricted AI chips to China, posing a direct U.S. national security threat.",
+      "description": "This framing treats the regulatory investigations and Huang's reinstatement as symptoms of a deeper failure to keep America's most advanced AI hardware out of adversarial hands.",
+      "emphasizes": "Chip smuggling via third-party distributors, Huang's relationship with a suspected Chinese intelligence asset, bipartisan congressional alarm, and the adequacy of export-control enforcement",
+      "downplays": "Nvidia's stated compliance efforts, the commercial rationale for selling to China, and the symbolic accountability of the $1 salary",
+      "tone": "alarmed",
+      "sample_headlines": [
+        "Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China",
+        "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+        "Nvidia CEO Jensen Huang Faces Congress: 4 National Security Issues At Stake"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "da252e3718a6",
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Senators on both sides of the aisle grilled Huang over his extramarital affairs, how the company's chips ended up in China, and the national security implications.",
+          "date": "2026-12-03",
+          "role_evidence": "Live-blog of Senate Banking Committee hearing drove broad public awareness of the bipartisan national-security framing",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581455+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "8de074ff027b",
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+          "date": "2026-12-01",
+          "role_evidence": "Reported on closed-door House hearings the same day, framing the event as a bipartisan national-security concern before Senate testimony",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581510+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "602cca9e630b",
+          "name": "Foreign Policy / Ben Buchanan",
+          "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+          "carrier_type": "news",
+          "amplifier_role": "originator",
+          "excerpt": "The AI expert who designed export restrictions for China explains why Nvidia's Jensen Huang is wrong in opposing protectionism.",
+          "date": "2026-12-09",
+          "role_evidence": "Policy-expert interview articulating the national-security case for chip controls against Huang's own congressional testimony",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581520+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The $189 million equity forfeiture and its material financial consequence to Huang",
+          "found_in_framing": "Symbolic Accountability, Billionaire Accountability Theater",
+          "impact": "Reader cannot assess whether Huang faced genuine financial consequences or only optics; overestimates the cost-free nature of the violation",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600591+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Nvidia's stated compliance efforts, new board-level security committee, and chief compliance officer role",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader sees only the failure, not the structural remediation; cannot evaluate whether Nvidia is addressing root causes or merely deflecting",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600615+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The board's failure to exercise independent oversight and the delayed SEC filing indicating governance breakdown",
+          "found_in_framing": "Corporate Governance Failure",
+          "impact": "Reader attributes the problem to export-control enforcement gaps rather than internal corporate governance; misses systemic accountability failure",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600620+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The structural power imbalance that allows founder-billionaires to operate with minimal accountability",
+          "found_in_framing": "Billionaire Accountability Theater",
+          "impact": "Reader sees this as an isolated national security lapse rather than a symptom of broader corporate power asymmetries",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600624+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:07:20.581532+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "34c7caa3",
+      "name": "Symbolic Accountability",
+      "short_label": "$1 salary is a PR gesture",
+      "question": "Does cutting Huang's salary to $1 constitute real accountability, or is it a cosmetic move that leaves deeper governance failures unaddressed?",
+      "key_claim": "The $1 salary is a largely meaningless public-relations gesture that does nothing to fix the internal-control failures, board oversight gaps, or export-compliance breakdowns at Nvidia.",
+      "traceable_claim": "Nvidia's reduction of Jensen Huang's salary to $1 is a largely meaningless public-relations gesture that does not address the company's underlying governance failures.",
+      "description": "Corporate governance experts and financial commentators argue the pay cut is symbolic theater because Huang's $111 billion net worth makes the salary irrelevant, and the board's decision to reinstate him signals that real accountability was never on the table.",
+      "emphasizes": "Huang's enormous personal wealth, the board's failure to impose substantive penalties, the gap between optics and structural reform, and shareholder litigation",
+      "downplays": "The $189 million equity forfeiture, Huang's new compliance commitments, and the genuine reputational cost to Nvidia",
+      "tone": "dismissive",
+      "sample_headlines": [
+        "Why Nvidia slashing Jensen Huang's salary to $1 is largely meaningless",
+        "Nvidia CEO Takes $1 Salary Amid Scandal: Symbolic Gesture or Investor Signal?",
+        "A Dollar Short of Real Accountability"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "28be9ef10f3f",
+          "name": "Fast Company",
+          "url": "https://www.fastcompany.com/91656285/why-nvidia-slashing-jensen-huangs-salary-to-1-is-largely-meaningless",
+          "carrier_type": "news",
+          "amplifier_role": "originator",
+          "excerpt": "Corporate governance experts say the mostly symbolic move does little to address the underlying problems that led the AI chipmaker into a leadership crisis.",
+          "date": "2026-12-10",
+          "role_evidence": "First major outlet to lead with the 'largely meaningless' framing, quoting governance academics directly",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581545+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "e668da99c80b",
+          "name": "Barron's",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
+          "date": "2026-12-10",
+          "role_evidence": "Framed the salary cut as the least alarming number in the filing, directing investor attention to the widening probe disclosures",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581552+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "6ac7fb95ba5f",
+          "name": "fzaoint.org (independent commentary)",
+          "url": "https://fzaoint.org/article/nvidia-cuts-jensen-huang-s-pay-to-1-amid-scandal-export-probe-reinstatement",
+          "carrier_type": "other",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "By keeping him in the corner office for a symbolic dollar, the board is admitting that they value his presence far more than their own governance standards.",
+          "date": "2026-12-10",
+          "role_evidence": "Sharply worded analysis amplifying the 'governance theater' critique to a broader online audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581558+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The actual national security implications of chip smuggling and the scale of restricted AI technology reaching China",
+          "found_in_framing": "National Security Risk",
+          "impact": "Reader dismisses the incident as corporate theater without understanding the geopolitical stakes; cannot weigh severity against accountability measures",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600629+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The $189 million equity forfeiture as a material financial penalty, not merely symbolic",
+          "found_in_framing": "National Security Reform / Compliance Pivot, Billionaire Accountability Theater",
+          "impact": "Reader overstates the toothlessness of accountability; conflates optics with total absence of consequences",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600632+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The genuine reputational cost to Nvidia, federal legal jeopardy, and operational complexity of CEO replacement",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader sees only performative action; cannot assess whether board faced real constraints or simply chose inaction",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600635+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The specific structural reforms (board committees, compliance infrastructure, lifecycle tracking) that address governance gaps",
+          "found_in_framing": "National Security Reform / Compliance Pivot, Corporate Governance Failure",
+          "impact": "Reader cannot distinguish between cosmetic gestures and substantive internal-control improvements",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600638+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:07:20.581566+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "37797cd6",
+      "name": "Corporate Governance Failure",
+      "short_label": "Board failed its oversight duty",
+      "question": "Did Nvidia's board of directors fail in its fiduciary and oversight responsibilities \u2014 from allowing Huang's conduct to go unchecked, to reinstating him under political pressure?",
+      "key_claim": "Nvidia's board failed shareholders by tolerating Huang's policy violations, reinstating him after White House lobbying, and disclosing material weaknesses in internal controls only after a delayed SEC filing.",
+      "traceable_claim": "Nvidia's board of directors failed its fiduciary duty by tolerating Jensen Huang's policy violations, reinstating him under White House pressure, and belatedly disclosing material weaknesses in internal financial controls.",
+      "description": "This framing focuses on structural board dysfunction \u2014 the sequence of resignation, reinstatement, delayed 10-Q, and multi-agency probe disclosures as evidence that Nvidia's governance apparatus was captured by its founder.",
+      "emphasizes": "Board independence, the delayed 10-Q filing, material-weakness disclosures, shareholder lawsuits, and the political circumstances of Huang's reinstatement",
+      "downplays": "Huang's operational indispensability, Nvidia's strong underlying business, and the new compliance measures announced",
+      "tone": "accusatory",
+      "sample_headlines": [
+        "Nvidia Reduces Jensen Huang's Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks",
+        "Nvidia files delayed 10-Q report in nick of time; Jensen Huang takes $1 annual salary",
+        "Nvidia Cuts Jensen Huang's Salary to $1 Amid Expanding Corporate Crisis"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "cb758fe2681d",
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Nvidia prioritized growth over governance.",
+          "date": "2026-12-10",
+          "role_evidence": "High-reach financial outlet foregrounding the board's oversight failures and the sequence of resignation-reinstatement as a governance story",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581574+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "4d78821c4d97",
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Nvidia cut CEO Jensen Huang's base salary to $1 and strips $189M in stock awards amid DOJ and SEC probes into company conduct and export controls.",
+          "date": "2026-12-10",
+          "role_evidence": "Noted the White House lobbying role in reinstatement, linking political interference to governance failure",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581579+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "893489f8c907",
+          "name": "Nvidia 10-Q SEC Filing (Nvidia Corp.)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "Government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed\u2026 our internal controls, our Board of Directors' decisions with regard to Mr. Huang.",
+          "date": "2026-12-10",
+          "role_evidence": "The primary source document that disclosed the full scope of board-oversight investigations, originating the governance-failure narrative",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581585+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The national security threat posed by chip smuggling and the geopolitical context of U.S.-China AI competition",
+          "found_in_framing": "National Security Risk",
+          "impact": "Reader focuses on board process rather than the underlying violation's severity; cannot contextualize why reinstatement was controversial",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600642+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Huang's operational indispensability to Nvidia's business and the practical difficulty of replacing a founder-CEO",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader may view board's reinstatement decision as purely political rather than acknowledging genuine operational constraints",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600645+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The new compliance measures, board-level security committee, and structural reforms announced post-violation",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader sees only governance failure without evidence of remediation; cannot assess whether board is now functioning effectively",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600649+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Nvidia's strong underlying business fundamentals and strategic importance to U.S. AI leadership",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader may overestimate the severity of governance failures relative to the company's operational health and strategic value",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600652+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:07:20.581594+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "acfd86a4",
+      "name": "National Security Reform / Compliance Pivot",
+      "short_label": "Nvidia overhauls chip security",
+      "question": "Is Nvidia taking credible, substantive steps to reform its export-control and national-security compliance in response to the scandal?",
+      "key_claim": "Nvidia is undertaking a genuine and sweeping overhaul of its chip-security and export-compliance infrastructure \u2014 including new board committees, a chief compliance officer, and lifecycle tracking of processors \u2014 that goes beyond symbolic gestures.",
+      "traceable_claim": "Nvidia is undertaking a sweeping overhaul of its export-compliance and national-security infrastructure, including new board committees and processor lifecycle tracking, in response to the Jensen Huang scandal.",
+      "description": "This framing, largely advanced by Nvidia itself and sympathetic tech/business press, treats the $1 salary and compliance announcements as part of a credible institutional reset rather than mere optics.",
+      "emphasizes": "New compliance roles, board-level national-security committee, Huang's congressional testimony commitments, and Nvidia's strategic importance to U.S. AI leadership",
+      "downplays": "The depth of existing violations, the political circumstances of reinstatement, and skepticism from governance experts",
+      "tone": "measured",
+      "sample_headlines": [
+        "Nvidia CEO Jensen Huang Overhauls AI Chip Security and Accepts $1 Salary Amid Congressional Scrutiny",
+        "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+        "Huang defends China chip strategy, denies national security violations"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "c7fe6a0a2368",
+          "name": "Nvidia Corp. / Jensen Huang (congressional testimony)",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "Nvidia CEO Jensen Huang laid out the company's sweeping new export controls meant to prevent its chips from being smuggled to China.",
+          "date": "2026-12-11",
+          "role_evidence": "Huang's own prepared congressional remarks are the primary source of the 'credible reform' framing",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581600+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "96ee156cf6dd",
+          "name": "CrowdFund Insider",
+          "url": "https://www.crowdfundinsider.com/2026/12/329051-nvidia-ceo-jensen-huang-overhauls-ai-chip-security-and-accepts-1-salary-amid-congressional-scrutiny/",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Nvidia is restructuring how it monitors and distributes its artificial intelligence hardware following mounting pressure from U.S. lawmakers over illicit chip transfers to China.",
+          "date": "2026-12-13",
+          "role_evidence": "Framed the compliance overhaul as the lead story, amplifying Nvidia's reform narrative to a fintech/startup audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581605+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "03591d01fe42",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Nvidia CEO Jensen Huang doubled down on his belief that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure.",
+          "date": "2026-12-01",
+          "role_evidence": "High-traffic tech outlet gave wide reach to Huang's strategic defense of Nvidia's China policy as pro-U.S. AI leadership",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581612+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The depth and scope of existing export-control violations and the scale of restricted chips that reached China",
+          "found_in_framing": "National Security Risk",
+          "impact": "Reader cannot assess whether new compliance measures are proportionate to the violation; may underestimate the severity of what occurred",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600656+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The political circumstances of Huang's reinstatement and White House lobbying that preceded it",
+          "found_in_framing": "Corporate Governance Failure",
+          "impact": "Reader sees compliance pivot as purely merit-based rather than understanding the political pressure that enabled Huang's return",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600659+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Skepticism from governance experts about whether board-level committees and compliance roles address root causes",
+          "found_in_framing": "Corporate Governance Failure, Symbolic Accountability",
+          "impact": "Reader accepts compliance measures at face value without critical evaluation of their adequacy or likelihood of preventing future violations",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600663+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The $1 salary as a public-relations gesture and the gap between optics and structural reform",
+          "found_in_framing": "Symbolic Accountability, Billionaire Accountability Theater",
+          "impact": "Reader may conflate compliance infrastructure announcements with genuine accountability; cannot distinguish between substantive and performative actions",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600666+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:07:20.581619+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "f19efcb6",
+      "name": "Billionaire Accountability Theater",
+      "short_label": "Rules don't apply to the ultra-rich",
+      "question": "Does the $1 salary reveal a systemic double standard in which billionaire founders face only cosmetic consequences for conduct that would end ordinary employees' careers?",
+      "key_claim": "The $1 salary stunt exposes how corporate America's accountability mechanisms are structurally toothless against founder-billionaires whose wealth and perceived indispensability place them above the rules.",
+      "traceable_claim": "Nvidia's $1 salary for Jensen Huang exposes a systemic double standard in which billionaire founders face only cosmetic consequences for conduct that would end ordinary employees' careers.",
+      "description": "This populist framing \u2014 prominent in entertainment media, social commentary, and left-leaning outlets \u2014 uses the absurdity of a $111 billion man taking a $1 salary as a lens on wealth inequality and the hollowness of elite accountability.",
+      "emphasizes": "Huang's $111 billion net worth, the triviality of the financial penalty relative to his wealth, the contrast with ordinary workers, and the board's decision to retain him",
+      "downplays": "The $189 million equity forfeiture, the genuine legal jeopardy from federal probes, and the operational complexity of replacing a founder-CEO",
+      "tone": "populist",
+      "sample_headlines": [
+        "Nvidia CEO Jensen Huang's Salary Slashed to $1 After Affair Scandal \u2014 'That'll show him'",
+        "Jensen Huang net worth: Nvidia CEO's $1 salary explained",
+        "Nvidia Cuts Jensen Huang's Salary to $1. His $108 Billion Stake Stays Intact."
+      ],
+      "carriers": [
+        {
+          "carrier_id": "ff68920e8cfd",
+          "name": "TMZ",
+          "url": "https://www.tmz.com/2026/12/10/nvidia-jensen-huang-one-dollar-salary/",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "But yeah, a $1 salary ... that'll show him.",
+          "date": "2026-12-10",
+          "role_evidence": "Entertainment outlet with massive reach deployed sarcasm to frame the pay cut as a joke punishment for a billionaire, driving viral social sharing",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 404",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581628+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "c676062b525d",
+          "name": "Yahoo Finance / Barron's",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-cuts-jensen-huang-salary-162059458.html",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Nvidia Cuts Jensen Huang's Salary to $1. His $108 Billion Stake Stays Intact.",
+          "date": "2026-12-10",
+          "role_evidence": "Headline explicitly juxtaposing the $1 salary against the intact $108 billion stake crystallized the wealth-inequality angle for a financial audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581635+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "c466dc23f591",
+          "name": "NewsNation",
+          "url": "https://www.newsnationnow.com/business/jensen-huang-net-worth-nvidia-one-dollar-salary/",
+          "carrier_type": "news",
+          "amplifier_role": "mention",
+          "excerpt": "Nvidia CEO Jensen Huang remains one of the world's wealthiest people despite agreeing to a $1 annual salary and forfeiting up to $189 million in stock awards.",
+          "date": "2026-12-12",
+          "role_evidence": "Explainer piece contextualizing the $1 salary against Huang's net worth, reinforcing the 'meaningless penalty' narrative for a general audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:20.581641+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The $189 million equity forfeiture as a material financial consequence, not merely symbolic",
+          "found_in_framing": "Symbolic Accountability, National Security Reform / Compliance Pivot",
+          "impact": "Reader overstates the absence of financial accountability; conflates the $1 salary with total lack of consequences",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600670+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The genuine legal jeopardy from federal probes and regulatory enforcement actions",
+          "found_in_framing": "National Security Risk, Corporate Governance Failure",
+          "impact": "Reader sees only corporate theater without understanding real legal and regulatory risks Huang and Nvidia face",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600672+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The operational complexity of replacing a founder-CEO and the genuine constraints on board action",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader attributes board's reinstatement decision solely to power imbalance rather than acknowledging legitimate operational considerations",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600680+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The national security implications of the violations and the geopolitical stakes of U.S.-China AI competition",
+          "found_in_framing": "National Security Risk",
+          "impact": "Reader focuses on wealth inequality rather than understanding why the violation was serious; may trivialize the underlying conduct",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600684+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The structural reforms and new compliance infrastructure that go beyond symbolic gestures",
+          "found_in_framing": "National Security Reform / Compliance Pivot",
+          "impact": "Reader dismisses all accountability measures as theater; cannot distinguish between performative and substantive corporate actions",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:07:39.600687+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:07:20.581648+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    }
+  ],
+  "gap_analysis": "Missing: the shareholder/investor perspective on whether this move protects or damages long-term company value and stock performance. Missing: the employee angle\u2014how rank-and-file workers view executive compensation cuts amid potential layoffs or restructuring from regulatory pressure. Missing: the regulatory/investigative body's own framing of whether symbolic gestures like salary cuts constitute meaningful compliance or distract from substantive violations. Missing: the competitive/industry perspective on whether this sets precedent that pressures other tech CEOs or represents isolated theater that competitors will ignore.",
+  "fingerprints": [],
+  "coverage_lean": {
+    "event": "Nvidia reduced CEO Jensen Huang's salary to $1 annually while the company disclosed it is subject to multiple regulatory investigations.",
+    "rated_outlets": 6,
+    "distribution": {
+      "left": 0,
+      "lean-left": 2,
+      "center": 4,
+      "lean-right": 0,
+      "right": 0
+    },
+    "distribution_pct": {
+      "left": 0,
+      "lean-left": 33,
+      "center": 67,
+      "lean-right": 0,
+      "right": 0
+    },
+    "left_of_center": 2,
+    "center": 4,
+    "right_of_center": 0,
+    "lean_index": -0.33,
+    "resolve_rate": 0.55,
+    "skew": "one-sided: no right-of-center coverage found (possible blindspot)",
+    "coverage_gap": {
+      "unrated_news_carriers": 5,
+      "examples": [
+        {
+          "carrier": "Foreign Policy / Ben Buchanan",
+          "domain": "foreignpolicy.com"
+        },
+        {
+          "carrier": "Fast Company",
+          "domain": "fastcompany.com"
+        },
+        {
+          "carrier": "CrowdFund Insider",
+          "domain": "crowdfundinsider.com"
+        },
+        {
+          "carrier": "TMZ",
+          "domain": "tmz.com"
+        },
+        {
+          "carrier": "NewsNation",
+          "domain": "newsnationnow.com"
+        }
+      ]
+    },
+    "non_news_carriers": 2,
+    "matched": [
+      {
+        "outlet": "NBCNews.com",
+        "carrier": "NBC News",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "Yahoo! News",
+        "carrier": "Barron's",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "domain"
+      },
+      {
+        "outlet": "NPR Online News",
+        "carrier": "NPR",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "CNBC",
+        "carrier": "CNBC",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "The Hill",
+        "carrier": "The Hill",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "TechCrunch",
+        "carrier": "TechCrunch",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "domain"
+      }
+    ],
+    "ecosystem": {
+      "by_type": {
+        "news": 12,
+        "political": 0,
+        "social": 0,
+        "institutional": 2,
+        "academic": 0,
+        "other": 1
+      },
+      "vested_interest": 2,
+      "framings_with_vested": 2,
+      "n_framings": 5
+    },
+    "source_note": "https://raw.githubusercontent.com/favstats/AllSideR/master/data/allsides_data.csv",
+    "as_of": "2019-10-18"
+  },
+  "coalition": {
+    "n_framings": 5,
+    "n_actors": 13,
+    "framings": [
+      {
+        "framing_id": "2199bbee",
+        "name": "National Security Risk",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "4598ccc5c8a9",
+            "display": "Foreign Policy",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "ec8d2067e04e",
+            "display": "NBC News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "c87dd74f348d",
+            "display": "NPR",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "34c7caa3",
+        "name": "Symbolic Accountability",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "ed35238318cd",
+            "display": "Fast Company",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "a9e1995db5de",
+            "display": "fzaoint.org",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "37797cd6",
+        "name": "Corporate Governance Failure",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "bc679c9cf53c",
+            "display": "CNBC",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "756b0897a1c4",
+            "display": "Nvidia 10-Q SEC Filing",
+            "actor_type": "organization",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "2c2b079fb9d9",
+            "display": "The Hill",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "acfd86a4",
+        "name": "National Security Reform / Compliance Pivot",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "f5df3bf43357",
+            "display": "CrowdFund Insider",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "6b46a3e5a67e",
+            "display": "TechCrunch",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "f19efcb6",
+        "name": "Billionaire Accountability Theater",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "5fe17ebb0134",
+            "display": "TMZ",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "8f1397a4159a",
+            "display": "NewsNation",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      }
+    ],
+    "bridges": [],
+    "contested_actors": [],
+    "framing_pairs": [
+      {
+        "a": "National Security Risk",
+        "b": "Symbolic Accountability",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "National Security Risk",
+        "b": "Corporate Governance Failure",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "National Security Risk",
+        "b": "National Security Reform / Compliance Pivot",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "National Security Risk",
+        "b": "Billionaire Accountability Theater",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Symbolic Accountability",
+        "b": "Corporate Governance Failure",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Corporate Governance Failure",
+        "b": "National Security Reform / Compliance Pivot",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Corporate Governance Failure",
+        "b": "Billionaire Accountability Theater",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Symbolic Accountability",
+        "b": "National Security Reform / Compliance Pivot",
+        "shared": 1,
+        "jaccard": 0.2
+      },
+      {
+        "a": "Symbolic Accountability",
+        "b": "Billionaire Accountability Theater",
+        "shared": 1,
+        "jaccard": 0.2
+      },
+      {
+        "a": "National Security Reform / Compliance Pivot",
+        "b": "Billionaire Accountability Theater",
+        "shared": 1,
+        "jaccard": 0.2
+      }
+    ],
+    "by_actor_type": {
+      "news": 11,
+      "reference": 1,
+      "organization": 1
+    },
+    "connectivity": {
+      "bridge_ratio": 0.0,
+      "siloed_share": 0.923,
+      "mean_jaccard": 0.06
+    },
+    "structure_note": "0 of 13 actors actively champion more than one framing (real cross-cutting, not just broad coverage); see the bridges and any contested actors for who connects \u2014 or splits \u2014 which lenses."
+  },
+  "circle_rollup": {},
+  "provenance": {
+    "origin": "ai",
+    "status": "ai_generated",
+    "model": "claude-sonnet-4-6",
+    "contributor_id": "",
+    "contributor_name": "",
+    "created_at": "2026-12-14T22:07:41.916978+00:00",
+    "confidence": 0.0,
+    "reasoning": "",
+    "confirmations": [],
+    "disputes": [],
+    "revisions": [],
+    "confirmation_count": 0,
+    "dispute_count": 0,
+    "is_settled": false
+  },
+  "contributions": [],
+  "contributors": []
+}

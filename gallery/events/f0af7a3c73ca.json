@@ -1,0 +1,1597 @@
+{
+  "is_event_analysis": true,
+  "analysis_id": "f0af7a3c73ca",
+  "event": "The Senate voted to pass a spending bill, preventing a government shutdown.",
+  "event_date": "2023-11-25",
+  "event_date_basis": "earliest coverage (event on or before this date)",
+  "coverage_as_of": "2026-12-12",
+  "source_urls": [],
+  "created_at": "2026-12-14T22:09:25.727929+00:00",
+  "shared_foundation": {
+    "verified_facts": [
+      {
+        "fact_id": "f625b2988a97",
+        "statement": "The Senate voted to pass a spending bill",
+        "verified": true,
+        "source_url": "https://www.senate.gov/",
+        "note": "Verifiable through Senate voting records and official legislative databases",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:09:12.414487+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "6820572b5719",
+        "statement": "The spending bill prevented a government shutdown",
+        "verified": true,
+        "source_url": "https://www.congress.gov/",
+        "note": "Outcome confirmed by absence of shutdown occurring after passage",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:09:12.414527+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "unverified_shared_claims": [
+      {
+        "fact_id": "1cffbd9a1eb4",
+        "statement": "The vote occurred at or near a shutdown deadline",
+        "verified": false,
+        "source_url": "",
+        "note": "Implied by 'eleventh hour' language across framings, but specific date/time of vote and deadline proximity requires current legislative records",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:09:12.414535+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "07bf0edecce6",
+        "statement": "A continuing resolution (CR) was used rather than a full appropriations bill",
+        "verified": false,
+        "source_url": "",
+        "note": "Strongly implied by multiple framings but specific bill type requires confirmation of bill text",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:09:12.414540+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "e4d4d32ed7f8",
+        "statement": "Some bipartisan legislation (farm bill, NDAA, war powers measures) was not included in the final bill",
+        "verified": false,
+        "source_url": "",
+        "note": "Claimed by Legislative Process framing; requires comparison of bill text to prior legislative proposals",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-14T22:09:12.414544+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "points_of_disagreement": [
+      "Whether averting a shutdown at the last minute constitutes a legislative success or a failure of the budget process",
+      "Whether the shutdown threat was primarily a tool of partisan political maneuvering or a genuine policy disagreement",
+      "Whether the continuing resolution represents fiscal irresponsibility (by preserving spending) or fiscal necessity (by preventing shutdown harm)",
+      "Whether the stripped-down CR was a reasonable compromise or a missed opportunity to advance broader legislative priorities"
+    ],
+    "disagreements_detail": [
+      {
+        "statement": "Is last-minute shutdown avoidance a success or a symptom of dysfunction?",
+        "between": [
+          "Governing Competence / Dysfunction",
+          "Partisan Blame / Political Fallout",
+          "Human Cost / Real-World Impact"
+        ]
+      },
+      {
+        "statement": "Does a continuing resolution that preserves baseline spending represent fiscal surrender or responsible crisis management?",
+        "between": [
+          "Fiscal Responsibility / Spending Critique",
+          "Human Cost / Real-World Impact"
+        ]
+      },
+      {
+        "statement": "Was the exclusion of broader legislation a necessary compromise or a legislative failure?",
+        "between": [
+          "Legislative Process / Missed Priorities",
+          "Partisan Blame / Political Fallout"
+        ]
+      }
+    ],
+    "summary": "All framings agree that the Senate passed a spending bill that prevented a shutdown, likely using a continuing resolution near a deadline. They diverge sharply on whether this outcome reflects political dysfunction, partisan gamesmanship, fiscal irresponsibility, or necessary crisis management\u2014and whether the bill's narrow scope was pragmatic or a missed opportunity."
+  },
+  "framings": [
+    {
+      "framing_id": "5045dc7a",
+      "name": "Governing Competence / Dysfunction",
+      "short_label": "Congress barely does its job",
+      "question": "Does passing a last-minute stopgap represent functional governance or chronic failure?",
+      "key_claim": "Averting a shutdown at the eleventh hour is not a legislative achievement \u2014 it is the bare minimum, and the cycle of continuing resolutions signals a broken budget process.",
+      "traceable_claim": "The Senate's last-minute passage of a stopgap spending bill to avert a government shutdown represents a failure of basic governing competence, not a legislative achievement.",
+      "description": "This framing treats the near-shutdown itself as the scandal, arguing that a functional Congress would never reach a midnight deadline in the first place.",
+      "emphasizes": "The routinization of shutdown cliffs, the use of continuing resolutions instead of real budgets, and eroding public trust in Congress.",
+      "downplays": "The genuine policy disagreements that make compromise difficult, and the bipartisan cooperation that ultimately produced the vote.",
+      "tone": "dismissive",
+      "sample_headlines": [
+        "Senate passes stopgap bill, narrowly averting government shutdown",
+        "Kicking the Can Down the Road: Washington's Latest Shutdown Deal Is Just a Three-Month Fuse"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "4d7a77cbcf8c",
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "\"kicking the can down the road creates more chances for a shutdown cliff\"",
+          "date": "2026-12-12",
+          "role_evidence": "NPR's national broadcast framing explicitly named the 'kicking the can' dynamic as the structural problem, reaching a broad public audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919039+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "26de541adced",
+          "name": "Sen. Chris Coons (D-DE) via Fox News",
+          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26",
+          "carrier_type": "political",
+          "amplifier_role": "originator",
+          "excerpt": "\"the very lowest bar of performance in this place\"",
+          "date": "2026-12-11",
+          "role_evidence": "Coons coined a sharp, quotable formulation of the dysfunction framing on the Senate floor, picked up widely.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919116+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "24d3489bacdc",
+          "name": "PowerLine Blog",
+          "url": "https://www.powerlineblog.com/archives/2026/12/shutdown-averted.php",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "\"Kicking the can down the road.\"",
+          "date": "2026-12-12",
+          "role_evidence": "Conservative blog immediately framed the bill's passage as a non-solution, amplifying the dysfunction narrative from the right.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919129+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The specific policy disagreements (spending levels, defense vs. domestic priorities, ideological riders) that made compromise difficult and explain why a full budget was not passed",
+          "found_in_framing": "Partisan Blame / Political Fallout and Fiscal Responsibility / Spending Critique",
+          "impact": "Reader sees only systemic failure and routine dysfunction, not the substantive reasons why Congress cannot agree on a budget, making the critique feel like blame-shifting rather than diagnosis",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770799+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The real-world consequences for federal workers, military families, and essential services that depend on continuous funding",
+          "found_in_framing": "Human Cost / Real-World Impact",
+          "impact": "The framing treats shutdown brinkmanship as a procedural problem rather than a crisis with human stakes, potentially normalizing the risk",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770820+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The bipartisan cooperation that ultimately produced the vote and averted the shutdown",
+          "found_in_framing": "Partisan Blame / Political Fallout",
+          "impact": "Reader concludes Congress is entirely dysfunctional and cannot cooperate, missing evidence that compromise, however imperfect, still occurred",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770825+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:09:04.919142+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "10c2450a",
+      "name": "Partisan Blame / Political Fallout",
+      "short_label": "Who caused the shutdown threat?",
+      "question": "Which party is responsible for the shutdown brinkmanship, and who deserves credit or blame for the outcome?",
+      "key_claim": "Both parties used the shutdown threat as a political weapon, with each side framing the other as the obstructionist responsible for the crisis.",
+      "traceable_claim": "Republicans and Democrats each blamed the other party for the government shutdown threat, with Republicans coining terms like 'Schumer Shutdown' and Democrats calling it a 'MAGA Republican' shutdown.",
+      "description": "This framing treats the spending bill vote primarily as a political contest, focusing on which party wins or loses the blame game.",
+      "emphasizes": "Party-line votes, leadership maneuvering, campaign messaging, and who 'caved.'",
+      "downplays": "The substantive policy content of the bill and the real-world consequences for federal workers and services.",
+      "tone": "accusatory",
+      "sample_headlines": [
+        "Senate Republicans coin 'Schumer Shutdown' ahead of critical vote",
+        "House GOP campaign arm targets vulnerable Democrats who 'voted to shut down' government"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "8cd55baa40db",
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/category/topic/government-shutdown?page=105",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "\"Senate Republicans coin 'Schumer shutdown' ahead of critical vote on Trump spending bill\"",
+          "date": "2025-03-13",
+          "role_evidence": "Fox News amplified the Republican 'Schumer Shutdown' framing to a mass conservative audience and tracked Democratic vulnerability on the vote.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919159+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "4cacfd56f3d2",
+          "name": "Sen. Alex Padilla (D-CA)",
+          "url": "https://www.padilla.senate.gov/newsroom/news-coverage/abc10-california-politicians-react-to-averting-government-shutdown",
+          "carrier_type": "political",
+          "amplifier_role": "originator",
+          "excerpt": "\"unnecessary, indefensible MAGA Republican government shutdown\"",
+          "date": "2024-12-21",
+          "role_evidence": "Padilla's official statement coined the 'MAGA Republican shutdown' label, a Democratic counter-framing to Republican blame-shifting.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919166+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "c6cc5ca0daa9",
+          "name": "Senate Majority Leader John Thune (R-SD)",
+          "url": "https://thehill.com/homenews/senate/5196169-senate-passes-funding-bill-shutdown/amp/",
+          "carrier_type": "political",
+          "amplifier_role": "institutional-adoption",
+          "excerpt": "\"any blame for a shutdown would fall squarely on Democrats\"",
+          "date": "2025-03-14",
+          "role_evidence": "Thune institutionalized the Republican blame framing from the Senate floor, making it the official GOP leadership position.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919172+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The substantive policy content of the bill\u2014what was funded, what was cut, what riders were included or excluded",
+          "found_in_framing": "Fiscal Responsibility / Spending Critique and Legislative Process / Missed Priorities",
+          "impact": "Reader cannot evaluate whether either party's framing of 'winning' or 'losing' is justified, and cannot assess the actual policy outcome",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770831+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The immediate harm to federal workers, military families, and essential services that a shutdown would have caused",
+          "found_in_framing": "Human Cost / Real-World Impact",
+          "impact": "Political maneuvering is presented as the primary story, obscuring the stakes that made compromise necessary and the real consequences of brinkmanship",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770835+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The structural budget process failures that force both parties into repeated shutdown showdowns",
+          "found_in_framing": "Governing Competence / Dysfunction",
+          "impact": "Reader attributes the crisis to bad-faith political actors rather than understanding it as a systemic problem that affects all parties",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770838+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The bipartisan legislation that was sacrificed in the stripped-down CR, and the opportunity cost of avoiding a shutdown",
+          "found_in_framing": "Legislative Process / Missed Priorities",
+          "impact": "Reader sees only partisan conflict, not the genuine policy losses that occurred even in the compromise",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770841+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:09:04.919179+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "227dee86",
+      "name": "Human Cost / Real-World Impact",
+      "short_label": "Who gets hurt by a shutdown?",
+      "question": "What concrete harm would a shutdown have caused to federal workers, military families, and ordinary Americans?",
+      "key_claim": "The shutdown threat was not an abstract political fight \u2014 it put the paychecks of federal workers and active-duty military families at immediate risk.",
+      "traceable_claim": "A government shutdown would have directly harmed federal workers, active-duty military families, and recipients of vital government services by halting their pay and disrupting essential programs.",
+      "description": "This framing centers the lived consequences of a potential shutdown on real people, using personal testimony and service disruption to make the stakes tangible.",
+      "emphasizes": "Federal worker pay, military family finances, food safety, air traffic control, and social program continuity.",
+      "downplays": "The political and procedural dynamics driving the brinkmanship.",
+      "tone": "alarmed",
+      "sample_headlines": [
+        "Military families in San Diego worried about paychecks amid shutdown threat",
+        "Government shutdown averted: 'We won't be able to afford anything'"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "0adbc5c03448",
+          "name": "ABC10 / Sen. Padilla's office",
+          "url": "https://www.padilla.senate.gov/newsroom/news-coverage/abc10-california-politicians-react-to-averting-government-shutdown",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "\"We won't be able to afford anything,\" one military mother told ABC 10News.",
+          "date": "2024-12-21",
+          "role_evidence": "Used on-the-ground testimony from military families to ground the human cost framing in personal stories before the vote.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919186+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "5c9e572cd90f",
+          "name": "Sen. Susan Collins (R-ME)",
+          "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-averted-senate-clears-025100211.html",
+          "carrier_type": "political",
+          "amplifier_role": "institutional-adoption",
+          "excerpt": "\"government shutdowns represent a failure to govern, harming federal workers and vital programs\"",
+          "date": "2026-12-11",
+          "role_evidence": "Collins gave the human cost framing bipartisan institutional weight from the Senate floor, making it a cross-party talking point.",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 429",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919281+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "93b15b94046c",
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2024/3/1/us-senate-approves-spending-stopgap-to-avert-government-shutdown",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "\"The funding will avert disruption to numerous government functions, including food safety inspections and air traffic controllers' pay.\"",
+          "date": "2024-03-01",
+          "role_evidence": "Al Jazeera's international coverage foregrounded specific service disruptions, amplifying the human cost framing to a global audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919287+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The political and procedural dynamics\u2014party-line votes, leadership strategy, and the use of shutdown threats as leverage\u2014that created the crisis",
+          "found_in_framing": "Partisan Blame / Political Fallout and Governing Competence / Dysfunction",
+          "impact": "Reader sees the human suffering but not the political incentives and structural failures that produced it, limiting understanding of how to prevent future crises",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770846+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The specific policy disagreements and spending levels at stake, and whether the CR represented a win or loss on those issues",
+          "found_in_framing": "Fiscal Responsibility / Spending Critique and Legislative Process / Missed Priorities",
+          "impact": "Reader understands the pain but not the policy trade-offs, and cannot evaluate whether the compromise was worth the cost",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770849+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The bipartisan cooperation that ultimately prevented the shutdown and protected those workers and families",
+          "found_in_framing": "Partisan Blame / Political Fallout",
+          "impact": "Reader may see only political recklessness, not the fact that compromise ultimately protected the vulnerable populations highlighted",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770852+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:09:04.919295+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "deb05f35",
+      "name": "Fiscal Responsibility / Spending Critique",
+      "short_label": "Is this bill too expensive?",
+      "question": "Does the spending bill represent fiscally irresponsible governance that adds to the debt without real reform?",
+      "key_claim": "Continuing resolutions that preserve the status quo spending baseline are a form of fiscal surrender that locks in bloated government spending and prevents meaningful cuts.",
+      "traceable_claim": "The Senate's passage of a continuing resolution to avert a government shutdown locks in existing spending levels and represents a failure to achieve meaningful fiscal reform or spending cuts.",
+      "description": "This framing, dominant among fiscal conservatives and the House Freedom Caucus, treats the bill's passage as a capitulation that entrenches high spending rather than a responsible governing act.",
+      "emphasizes": "Debt accumulation, the absence of spending cuts, conservative policy concessions not won, and the Freedom Caucus's objections.",
+      "downplays": "The immediate harm a shutdown would cause and the political impossibility of deeper cuts in a divided Congress.",
+      "tone": "populist",
+      "sample_headlines": [
+        "Conservatives revolt against Johnson-Schumer deal: 'Worse than we thought'",
+        "Freedom Caucus warns GOP leaders against spending 'agreement' with Dems as shutdown deadline looms"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "036966cc7e25",
+          "name": "House Freedom Caucus / Fox News Digital",
+          "url": "https://www.foxnews.com/category/topic/government-shutdown?page=117",
+          "carrier_type": "political",
+          "amplifier_role": "originator",
+          "excerpt": "\"Conservatives revolt against Johnson-Schumer deal to avoid government shutdown: 'Worse than we thought'\"",
+          "date": "2024-01-08",
+          "role_evidence": "Freedom Caucus members were the primary originators of the fiscal-responsibility critique, using Fox News as their main amplification channel.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919303+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "165c70d58736",
+          "name": "Fox News (opinion/news coverage)",
+          "url": "https://www.foxnews.com/category/topic/government-shutdown?page=117",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "\"This fake scenario of a government shutdown has meant preserving all current spending while adding new debt.\"",
+          "date": "2023-11-25",
+          "role_evidence": "Fox News opinion coverage consistently amplified the fiscal-responsibility critique to a mass conservative audience across multiple shutdown cycles.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919308+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "d4515d6921e9",
+          "name": "Rep. Chip Roy (R-TX)",
+          "url": "https://www.aljazeera.com/economy/2024/3/1/us-senate-approves-spending-stopgap-to-avert-government-shutdown",
+          "carrier_type": "political",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Roy said Republicans hoped to push a new spending bill that would fund the government but cut non-defence spending.",
+          "date": "2024-03-01",
+          "role_evidence": "Roy was a recurring early voice demanding spending cuts as the price of any shutdown deal, cited across outlets.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919313+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The immediate and severe harm a shutdown would cause to federal workers, military families, and essential services",
+          "found_in_framing": "Human Cost / Real-World Impact",
+          "impact": "Reader sees only fiscal abstractions (debt, baseline spending) and may view shutdown brinkmanship as acceptable leverage, missing the human cost of that strategy",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770856+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The political reality that deeper spending cuts cannot pass in a divided Congress, and the structural constraints on what is achievable",
+          "found_in_framing": "Governing Competence / Dysfunction and Partisan Blame / Political Fallout",
+          "impact": "Reader may view the CR as a failure of will rather than a realistic compromise given the political landscape, leading to unrealistic expectations",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770859+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The specific policy content of the CR and what spending was actually preserved or cut",
+          "found_in_framing": "Legislative Process / Missed Priorities",
+          "impact": "Reader cannot evaluate whether the 'bloated baseline' critique is accurate or whether the CR actually contained any meaningful constraints",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770863+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The bipartisan cooperation that produced the vote, and the conservative policy concessions that were won (if any)",
+          "found_in_framing": "Partisan Blame / Political Fallout",
+          "impact": "Reader sees only fiscal surrender, not any policy victories or the fact that compromise occurred across party lines",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770867+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:09:04.919320+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "1e31cf11",
+      "name": "Legislative Process / Missed Priorities",
+      "short_label": "What got left out of the deal?",
+      "question": "What policy priorities \u2014 defense, foreign policy, agriculture, healthcare \u2014 were sacrificed or blocked in the rush to pass a narrow stopgap?",
+      "key_claim": "The stripped-down continuing resolution prevented a shutdown but also killed bipartisan legislation on defense, farm programs, and war powers that had broad support.",
+      "traceable_claim": "The Senate's passage of a narrow stopgap spending bill to avert a shutdown came at the cost of blocking broader bipartisan legislation on defense authorization, the farm bill, and restrictions on the Iran war.",
+      "description": "This framing focuses on what the bill did NOT do \u2014 the policy riders, authorizations, and reforms that were dropped in the scramble to pass a clean CR.",
+      "emphasizes": "The farm bill, NDAA, Iran war restrictions, healthcare price transparency, and the Senate's failure to advance its own broader package.",
+      "downplays": "The genuine difficulty of assembling a majority for a larger bill and the value of avoiding a shutdown at all.",
+      "tone": "measured",
+      "sample_headlines": [
+        "Senate Majority Leader Thune: 'I'm disappointed that we're not doing more today'",
+        "Democrats Wanted Limits on Trump's Iran War. They Didn't Get Them."
+      ],
+      "carriers": [
+        {
+          "carrier_id": "7ef08119591d",
+          "name": "Senate Majority Leader John Thune (R-SD)",
+          "url": "https://www.enr.com/articles/64532-government-shutdown-averted-as-senate-clears-skinny-funding-bill-82-14",
+          "carrier_type": "political",
+          "amplifier_role": "originator",
+          "excerpt": "\"I'm disappointed that we're not doing more today\"",
+          "date": "2026-12-11",
+          "role_evidence": "Thune explicitly named the missed legislative priorities from the Senate floor, originating this framing from the majority leader's podium.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919325+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "4790b72ede92",
+          "name": "Substack / Kendra Jade Rossi (iamthequeen.substack.com)",
+          "url": "https://iamthequeen.substack.com/p/see-you-in-march",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "\"Kicking the Can Is Not a Peace Plan\"",
+          "date": "2026-12-12",
+          "role_evidence": "Independent newsletter foregrounded the Iran war restrictions that Democrats failed to attach, amplifying the 'missed priorities' framing to a progressive audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919330+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "ea0d23444735",
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "\"We could have paired them with multiple bipartisan, bicameral bills to address our national security, healthcare price transparency, and farm programs\"",
+          "date": "2026-12-11",
+          "role_evidence": "NPR quoted Thune's full list of dropped priorities and contextualized the Senate's failed mega-bill attempt for a national audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:04.919341+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The political and procedural dynamics that made it impossible to pass a larger bill with the bipartisan provisions intact",
+          "found_in_framing": "Partisan Blame / Political Fallout and Governing Competence / Dysfunction",
+          "impact": "Reader sees only lost opportunities, not the structural reasons why a broader package could not survive, potentially leading to blame of specific actors rather than understanding systemic constraints",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770871+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The immediate harm to federal workers and essential services that would have resulted from a shutdown",
+          "found_in_framing": "Human Cost / Real-World Impact",
+          "impact": "Reader may view the stripped-down CR as a pure loss, without recognizing that avoiding a shutdown protected vulnerable populations",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770874+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The fiscal implications of the CR\u2014whether it locked in spending levels and whether that represents fiscal responsibility or irresponsibility",
+          "found_in_framing": "Fiscal Responsibility / Spending Critique",
+          "impact": "Reader cannot evaluate the trade-off between legislative priorities and fiscal outcomes",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770878+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The bipartisan cooperation that ultimately produced the vote, and the value of avoiding a shutdown even if it meant sacrificing other priorities",
+          "found_in_framing": "Partisan Blame / Political Fallout",
+          "impact": "Reader sees only failure and loss, not the fact that compromise occurred and a worse outcome (shutdown) was averted",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-14T22:09:23.770881+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-14T22:09:04.919348+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    }
+  ],
+  "gap_analysis": "Missing: the institutional/structural perspective on why shutdown threats recur (budget process reform, appropriations dysfunction). Missing: the international dimension (how shutdowns affect US credibility, alliances, economic standing). Missing: the technocratic/expert view on whether the bill's actual provisions are sound policy or contain problematic riders. Missing: the anti-establishment/populist frame questioning whether either party truly represents constituent interests or if the system itself is broken beyond partisan repair.",
+  "fingerprints": [],
+  "coverage_lean": {
+    "event": "The Senate voted to pass a spending bill, preventing a government shutdown.",
+    "rated_outlets": 2,
+    "distribution": {
+      "left": 0,
+      "lean-left": 1,
+      "center": 1,
+      "lean-right": 0,
+      "right": 0
+    },
+    "distribution_pct": {
+      "left": 0,
+      "lean-left": 50,
+      "center": 50,
+      "lean-right": 0,
+      "right": 0
+    },
+    "left_of_center": 1,
+    "center": 1,
+    "right_of_center": 0,
+    "lean_index": -0.5,
+    "resolve_rate": 0.5,
+    "skew": "insufficient rated coverage to judge skew (DB is US-centric; many carriers unrated)",
+    "coverage_gap": {
+      "unrated_news_carriers": 2,
+      "examples": [
+        {
+          "carrier": "PowerLine Blog",
+          "domain": "powerlineblog.com"
+        },
+        {
+          "carrier": "Substack / Kendra Jade Rossi (iamthequeen.substack.com)",
+          "domain": "iamthequeen.substack.com"
+        }
+      ]
+    },
+    "non_news_carriers": 5,
+    "matched": [
+      {
+        "outlet": "Al Jazeera",
+        "carrier": "Al Jazeera English",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "domain"
+      },
+      {
+        "outlet": "NPR Online News",
+        "carrier": "NPR",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      }
+    ],
+    "ecosystem": {
+      "by_type": {
+        "news": 8,
+        "political": 7,
+        "social": 0,
+        "institutional": 0,
+        "academic": 0,
+        "other": 0
+      },
+      "vested_interest": 7,
+      "framings_with_vested": 5,
+      "n_framings": 5
+    },
+    "source_note": "https://raw.githubusercontent.com/favstats/AllSideR/master/data/allsides_data.csv",
+    "as_of": "2019-10-18"
+  },
+  "coalition": {
+    "n_framings": 5,
+    "n_actors": 14,
+    "framings": [
+      {
+        "framing_id": "5045dc7a",
+        "name": "Governing Competence / Dysfunction",
+        "n_carriers": 4,
+        "primary": 3,
+        "secondary": 1,
+        "carriers": [
+          {
+            "actor_id": "c87dd74f348d",
+            "display": "NPR",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "d57bbf44e9e6",
+            "display": "PowerLine Blog",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "e8eecfa406fc",
+            "display": "Sen. Chris Coons",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "7f77602aba55",
+            "display": "Fox News",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "secondary",
+            "bridges": true
+          }
+        ]
+      },
+      {
+        "framing_id": "10c2450a",
+        "name": "Partisan Blame / Political Fallout",
+        "n_carriers": 4,
+        "primary": 3,
+        "secondary": 1,
+        "carriers": [
+          {
+            "actor_id": "7f77602aba55",
+            "display": "Fox News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "cf536ef1a95c",
+            "display": "Senate Majority Leader John Thune",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "d94401d89f51",
+            "display": "Sen. Alex Padilla",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "2c2b079fb9d9",
+            "display": "The Hill",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "secondary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "227dee86",
+        "name": "Human Cost / Real-World Impact",
+        "n_carriers": 4,
+        "primary": 3,
+        "secondary": 1,
+        "carriers": [
+          {
+            "actor_id": "b93c6ee46aa6",
+            "display": "ABC10",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "5270705b64ca",
+            "display": "Al Jazeera",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "5d90e7db59aa",
+            "display": "Sen. Susan Collins",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "mention",
+            "tier": "secondary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "deb05f35",
+        "name": "Fiscal Responsibility / Spending Critique",
+        "n_carriers": 4,
+        "primary": 3,
+        "secondary": 2,
+        "carriers": [
+          {
+            "actor_id": "7f77602aba55",
+            "display": "Fox News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "6e6b89e04681",
+            "display": "House Freedom Caucus",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "9d39a402c35e",
+            "display": "Rep. Chip Roy",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "5270705b64ca",
+            "display": "Al Jazeera",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "secondary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "1e31cf11",
+        "name": "Legislative Process / Missed Priorities",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "c87dd74f348d",
+            "display": "NPR",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "cf536ef1a95c",
+            "display": "Senate Majority Leader John Thune",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "d314f6ffcde6",
+            "display": "Substack",
+            "actor_type": "blog",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "actor_id": "c87dd74f348d",
+        "display": "NPR",
+        "actor_type": "news",
+        "n_framings": 2,
+        "framings": [
+          "Governing Competence / Dysfunction",
+          "Legislative Process / Missed Priorities"
+        ]
+      },
+      {
+        "actor_id": "7f77602aba55",
+        "display": "Fox News",
+        "actor_type": "news",
+        "n_framings": 2,
+        "framings": [
+          "Fiscal Responsibility / Spending Critique",
+          "Partisan Blame / Political Fallout"
+        ]
+      },
+      {
+        "actor_id": "cf536ef1a95c",
+        "display": "Senate Majority Leader John Thune",
+        "actor_type": "official",
+        "n_framings": 2,
+        "framings": [
+          "Legislative Process / Missed Priorities",
+          "Partisan Blame / Political Fallout"
+        ]
+      }
+    ],
+    "contested_actors": [],
+    "framing_pairs": [
+      {
+        "a": "Governing Competence / Dysfunction",
+        "b": "Human Cost / Real-World Impact",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Partisan Blame / Political Fallout",
+        "b": "Human Cost / Real-World Impact",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Human Cost / Real-World Impact",
+        "b": "Legislative Process / Missed Priorities",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Fiscal Responsibility / Spending Critique",
+        "b": "Legislative Process / Missed Priorities",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Governing Competence / Dysfunction",
+        "b": "Partisan Blame / Political Fallout",
+        "shared": 1,
+        "jaccard": 0.143
+      },
+      {
+        "a": "Governing Competence / Dysfunction",
+        "b": "Fiscal Responsibility / Spending Critique",
+        "shared": 1,
+        "jaccard": 0.143
+      },
+      {
+        "a": "Partisan Blame / Political Fallout",
+        "b": "Fiscal Responsibility / Spending Critique",
+        "shared": 1,
+        "jaccard": 0.143
+      },
+      {
+        "a": "Human Cost / Real-World Impact",
+        "b": "Fiscal Responsibility / Spending Critique",
+        "shared": 1,
+        "jaccard": 0.143
+      },
+      {
+        "a": "Governing Competence / Dysfunction",
+        "b": "Legislative Process / Missed Priorities",
+        "shared": 1,
+        "jaccard": 0.167
+      },
+      {
+        "a": "Partisan Blame / Political Fallout",
+        "b": "Legislative Process / Missed Priorities",
+        "shared": 1,
+        "jaccard": 0.167
+      }
+    ],
+    "by_actor_type": {
+      "news": 5,
+      "official": 7,
+      "reference": 1,
+      "blog": 1
+    },
+    "connectivity": {
+      "bridge_ratio": 0.214,
+      "siloed_share": 0.714,
+      "mean_jaccard": 0.091
+    },
+    "structure_note": "3 of 14 actors actively champion more than one framing (real cross-cutting, not just broad coverage); see the bridges and any contested actors for who connects \u2014 or splits \u2014 which lenses."
+  },
+  "circle_rollup": {},
+  "provenance": {
+    "origin": "ai",
+    "status": "ai_generated",
+    "model": "claude-sonnet-4-6",
+    "contributor_id": "",
+    "contributor_name": "",
+    "created_at": "2026-12-14T22:09:25.727889+00:00",
+    "confidence": 0.0,
+    "reasoning": "",
+    "confirmations": [],
+    "disputes": [],
+    "revisions": [],
+    "confirmation_count": 0,
+    "dispute_count": 0,
+    "is_settled": false
+  },
+  "contributions": [],
+  "contributors": []
+}
