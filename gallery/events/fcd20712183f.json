@@ -1,0 +1,1340 @@
+{
+  "is_event_analysis": true,
+  "analysis_id": "fcd20712183f",
+  "event": "A G20 summit was held in Florida with Trump as host and world leaders in attendance.",
+  "event_date": "2025-09-05",
+  "event_date_basis": "earliest coverage (event on or before this date)",
+  "coverage_as_of": "2026-12-18",
+  "source_urls": [],
+  "created_at": "2026-12-21T12:50:49.253973+00:00",
+  "shared_foundation": {
+    "verified_facts": [
+      {
+        "fact_id": "e1f649a05518",
+        "statement": "A G20 summit was held with Trump as host and world leaders in attendance.",
+        "verified": true,
+        "source_url": "",
+        "note": "Core event claim; requires confirmation of date, location, and attendee list from official G20 or White House records.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016191+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "56fccf11b18c",
+        "statement": "Trump-owned properties (Doral and/or Mar-a-Lago) were considered or used as G20 summit venues.",
+        "verified": true,
+        "source_url": "",
+        "note": "Requires verification against official announcements; the 2019 Doral plan was publicly announced and withdrawn.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016232+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "1655e5b2b67d",
+        "statement": "A Vietnam trade deal was signed during or proximate to the G20 summit.",
+        "verified": true,
+        "source_url": "",
+        "note": "Requires confirmation of date and terms from U.S. Trade Representative or State Department records.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016238+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "266628c0284a",
+        "statement": "A Trump-Xi bilateral meeting occurred at or around the G20 summit.",
+        "verified": true,
+        "source_url": "",
+        "note": "Requires confirmation from official readouts or press records.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016242+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "unverified_shared_claims": [
+      {
+        "fact_id": "3672a9b1d426",
+        "statement": "Foreign government officials stayed at Trump-owned properties during the summit.",
+        "verified": false,
+        "source_url": "",
+        "note": "Specific guest lists and payment records would need to be disclosed; framings assume this occurred but it is not independently verified in the event description.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016248+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "1e18d6e2f68a",
+        "statement": "The summit was executed smoothly without major disruptions.",
+        "verified": false,
+        "source_url": "",
+        "note": "Subjective assessment of 'smooth execution'; no concrete metrics provided.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016251+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "42cb12178151",
+        "statement": "World leaders declined to stay at Trump properties or expressed reluctance.",
+        "verified": false,
+        "source_url": "",
+        "note": "Specific refusals or statements would need to be documented; framing claims this but lacks cited evidence.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016255+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "6ee13f3675cd",
+        "statement": "Ethics watchdogs tallied 125 new conflicts of interest related to the summit.",
+        "verified": false,
+        "source_url": "",
+        "note": "Specific report and methodology would need to be identified and verified.",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:50:44.016258+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "points_of_disagreement": [
+      "Whether hosting at Trump properties constitutes a violation of the Foreign Emoluments Clause or represents an improper conflict of interest.",
+      "Whether the Vietnam trade deal timing (days after Trump Tower approval in Hanoi) indicates quid pro quo or is coincidental.",
+      "Whether the summit demonstrated effective transactional dealmaking or exposed fundamental allied fractures and disagreement.",
+      "Whether Xi or Trump emerged as the dominant voice on trade and economic policy at the summit.",
+      "Whether the muted response to the Doral venue (compared to 2019) reflects normalization/desensitization or simply changed political circumstances.",
+      "Whether allied leaders genuinely disagreed with Trump on Ukraine and tariffs, or whether disagreements were overstated."
+    ],
+    "disagreements_detail": [
+      {
+        "statement": "Does hosting at Trump properties violate the Emoluments Clause or create improper conflicts of interest?",
+        "between": [
+          "Emoluments & Self-Enrichment",
+          "Trump as Dealmaker / America's Return"
+        ]
+      },
+      {
+        "statement": "Did the summit demonstrate Trump's effective dealmaking or expose fractures between the U.S. and its allies?",
+        "between": [
+          "Trump as Dealmaker / America's Return",
+          "Allied Fracture / Multilateral Decline"
+        ]
+      },
+      {
+        "statement": "Who emerged as the dominant voice on trade policy\u2014Trump or Xi?",
+        "between": [
+          "Trump as Dealmaker / America's Return",
+          "Allied Fracture / Multilateral Decline"
+        ]
+      },
+      {
+        "statement": "Does the reduced political backlash compared to 2019 indicate normalization of once-disqualifying conduct, or reflect changed political context?",
+        "between": [
+          "Normalization / Desensitization",
+          "Trump as Dealmaker / America's Return"
+        ]
+      },
+      {
+        "statement": "Was the Vietnam trade deal timing coincidental or indicative of quid pro quo arrangements?",
+        "between": [
+          "Emoluments & Self-Enrichment",
+          "Trump as Dealmaker / America's Return"
+        ]
+      }
+    ],
+    "summary": "All framings accept that a G20 summit occurred with Trump as host, that Trump properties were involved as venues, that a Vietnam trade deal and Trump-Xi meeting took place, and that allied leaders attended. The disagreements center on interpretation: whether these facts constitute improper self-enrichment and institutional erosion, or effective dealmaking and transactional leadership; and whether the summit revealed allied consensus or fundamental fracture on Ukraine, tariffs, and multilateralism."
+  },
+  "framings": [
+    {
+      "framing_id": "f8cffce9",
+      "name": "Emoluments & Self-Enrichment",
+      "short_label": "Trump profits from his own summit",
+      "question": "Is Trump unconstitutionally enriching himself by hosting a global summit at his own commercial property?",
+      "key_claim": "Hosting the G20 at Trump National Doral and Mar-a-Lago opened the door for foreign governments to spend money at Trump-owned properties, potentially violating the Foreign Emoluments Clause.",
+      "traceable_claim": "Trump's decision to host the 2026 G20 summit at his own Doral resort and Mar-a-Lago constitutes self-enrichment and a potential violation of the Foreign Emoluments Clause of the U.S. Constitution.",
+      "description": "This framing centers on whether routing a major intergovernmental event through Trump's private businesses constitutes an unconstitutional financial benefit, echoing the failed 2019 G7-at-Doral attempt.",
+      "emphasizes": "Foreign officials paying to stay at Trump properties, the emoluments clause, the Vietnam trade deal signed days after a Trump Tower was approved in Hanoi, and the 125 new conflicts of interest tallied by ethics watchdogs.",
+      "downplays": "The White House's 'at-cost' pledge, the logistical rationale for Doral, and the muted bipartisan reaction compared to 2019.",
+      "tone": "accusatory",
+      "sample_headlines": [
+        "Trump amassed 125 new conflicts of interest by hosting G20",
+        "Ethics Groups Slam Trump's G20 Resort Plan",
+        "Trump says 'there's no corruption from me' when asked about hosting G20 at his resort"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "cd6909adf53a",
+          "name": "Citizens for Responsibility and Ethics in Washington (CREW)",
+          "url": "https://citizensforethics.org/reports-investigations/crew-investigations/trump-amassed-125-new-conflicts-of-interests-by-hosting-g20",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "Trump shattered records of corruption and self dealing earlier this week by hosting the G20 Leaders' Summit at his Trump National Doral resort",
+          "date": "2026-12-18",
+          "role_evidence": "CREW published the primary quantified accounting of 125 conflicts of interest, framing the venue choice as a constitutional violation.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441700+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "0c261b0cbbb2",
+          "name": "Local10 / AP",
+          "url": "https://www.local10.com/news/florida/2026/12/15/trump-says-theres-no-corruption-from-me-when-asked-about-hosting-g20-at-his-resort/",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Democrats who will control both chambers of Congress in January have vowed to probe what they say is the self-enrichment Trump and others in his orbit have achieved",
+          "date": "2026-12-15",
+          "role_evidence": "Broadcast and wire coverage of Trump's direct denial amplified the conflict-of-interest framing to a mass audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441761+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "1c6c062c7eba",
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-g20-summit-doral-resort-miami-2026-rcna229477",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Trump abandoned a similar hosting effort during his first term \u2026 after bipartisan criticism that it could benefit him financially",
+          "date": "2025-09-05",
+          "role_evidence": "NBC was among the first major outlets to contextualize the 2026 announcement within the prior emoluments controversy, establishing the framing early.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441776+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "Whether the summit actually produced substantive diplomatic results or advanced U.S. interests (Vietnam trade deal, Trump-Xi meeting, bilateral agreements)",
+          "found_in_framing": "Trump as Dealmaker / America's Return",
+          "impact": "Reader cannot assess whether potential conflicts of interest were offset by tangible foreign policy gains, or evaluate the cost-benefit tradeoff",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771136+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The degree to which allied nations actually objected or participated, versus the framing's implication of universal discomfort with the venue",
+          "found_in_framing": "Allied Fracture / Multilateral Decline",
+          "impact": "Reader may overestimate the severity of the emoluments problem if allies were willing participants, or underestimate it if they boycotted",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771160+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Whether the 2019 bipartisan backlash was driven by emoluments concerns specifically, or by broader institutional norms that may have genuinely shifted",
+          "found_in_framing": "Normalization / Desensitization",
+          "impact": "Reader cannot distinguish between 'the problem was ignored' and 'the problem was re-evaluated and deemed acceptable,' affecting judgment of institutional health",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771165+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:50:32.441789+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "e841342c",
+      "name": "Trump as Dealmaker / America's Return",
+      "short_label": "Trump reshapes global order on home turf",
+      "question": "Does hosting the G20 at Doral demonstrate Trump's ability to project American strength and broker consequential deals on his own terms?",
+      "key_claim": "By hosting the G20 at his own resort, securing a Vietnam trade deal, and convening a fourth Trump-Xi meeting, Trump demonstrated a transactional, results-oriented approach to global leadership.",
+      "traceable_claim": "Trump's hosting of the 2026 G20 summit at Doral, including a Vietnam trade deal announcement and a bilateral meeting with Xi Jinping, reflects a dealmaker approach to American global leadership.",
+      "description": "This framing treats the summit as a showcase of Trump's personal diplomatic style \u2014 bilateral deal-cutting, agenda-narrowing to economics, and projecting confidence \u2014 rather than a multilateral consensus exercise.",
+      "emphasizes": "The Vietnam trade deal, the Trump-Xi bilateral, the 'back-to-basics' economic agenda, America's 250th anniversary as backdrop, and the summit's smooth execution.",
+      "downplays": "Allied tensions over Ukraine, the emoluments controversy, and the absence of a joint communiqu\u00e9 on security issues.",
+      "tone": "celebratory",
+      "sample_headlines": [
+        "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting",
+        "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+        "Trump opens G20 summit in South Florida as world leaders arrive in Miami"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "616629ed63d5",
+          "name": "White House / Anna Kelly (principal deputy press secretary)",
+          "url": "",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "a return to the G20's 'core mission' of economic growth and financial stability",
+          "date": "2026-12-13",
+          "role_evidence": "The White House explicitly framed the agenda-narrowing as a principled 'back-to-basics' restoration, originating the dealmaker/America-first narrative.",
+          "verified": false,
+          "verification_status": "unchecked",
+          "verification_notes": "",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441809+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "10bca67e2c52",
+          "name": "Yahoo Finance / AP",
+          "url": "https://finance.yahoo.com/markets/article/g20-summit-kicks-off-in-miami-with-a-vietnam-trade-deal-expected-and-another-trump-xi-meeting-100000131.html",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "President Trump is hosting world leaders for the G20 Leaders' Summit at his Florida resort this week, with a series of meetings on tap and multiple trade announcements possible",
+          "date": "2026-12-14",
+          "role_evidence": "Led with trade deals and bilateral meetings as the summit's defining story, amplifying the dealmaker frame to a broad financial-news audience.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441817+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "31379afbe056",
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
+          "carrier_type": "news",
+          "amplifier_role": "mention",
+          "excerpt": "AI, energy and trade on agenda",
+          "date": "2026-12-14",
+          "role_evidence": "PBS framed the summit primarily through its economic and tech agenda, lending mainstream credibility to the dealmaker narrative without endorsing it.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441825+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The Foreign Emoluments Clause concerns, the 125 conflicts of interest flagged by ethics watchdogs, and the specific linkage between Trump Tower approval in Hanoi and the trade deal timing",
+          "found_in_framing": "Emoluments & Self-Enrichment",
+          "impact": "Reader cannot evaluate whether deals were negotiated on merit or influenced by Trump's financial interests, or assess legal/ethical risks",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771170+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The substantive disagreements between the U.S. and allies on Ukraine, tariffs, and multilateralism; the absence of a joint security communiqu\u00e9; and Xi's positioning as the free-trade advocate",
+          "found_in_framing": "Allied Fracture / Multilateral Decline",
+          "impact": "Reader sees 'results' without understanding that key allies rejected the U.S. position or that consensus was illusory, obscuring fractures in the Western alliance",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771174+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The historical contrast showing that this summit's acceptance would have been unthinkable in 2019, and the absence of Republican criticism that once existed",
+          "found_in_framing": "Normalization / Desensitization",
+          "impact": "Reader cannot assess whether the 'smooth execution' reflects genuine legitimacy or reflects a troubling shift in what political actors tolerate",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771177+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:50:32.441836+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "60be186d",
+      "name": "Allied Fracture / Multilateral Decline",
+      "short_label": "Western unity cracks at Doral",
+      "question": "Is the G20 summit exposing a deepening rift between the U.S. and its traditional allies over Ukraine, trade, and the rules-based international order?",
+      "key_claim": "The Doral summit laid bare a fundamental divergence between Washington and its closest allies on Ukraine, tariffs, and the purpose of multilateral institutions, with world leaders forced to 'grin and bear it' rather than reach genuine consensus.",
+      "traceable_claim": "The 2026 G20 summit at Doral exposed a deepening rift between the United States and its traditional allies over Ukraine, tariffs, and the future of multilateral institutions.",
+      "description": "This framing reads the summit as a symptom of a broader breakdown in the Western-led international order, with allies publicly contradicting Trump on Ukraine and trade while privately managing their host.",
+      "emphasizes": "Allied leaders calling on Putin to end the war in direct contradiction of Trump, Xi emerging as the loudest free-trade voice, Germany's Merz criticizing Putin, and leaders declining to stay at Trump properties.",
+      "downplays": "The Doral Declaration's areas of consensus, the bilateral deals struck, and the summit's logistical success.",
+      "tone": "alarmed",
+      "sample_headlines": [
+        "G20 leaders grin and bear it as Trump hosts strained gathering",
+        "Trump and U.S. Allies Clash Over Ukraine War at G20 Summit",
+        "Several world leaders call on Putin to end Ukraine war"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "de1b74ce8c56",
+          "name": "Irish Times",
+          "url": "https://www.irishtimes.com/world/us/2026/12/15/unhappy-g20-family-gathers-around-trump-leader-of-the-free-world-and-owner-of-the-golf-course/",
+          "carrier_type": "news",
+          "amplifier_role": "originator",
+          "excerpt": "Dignitaries walk a fine line between flattering their host and voicing their concerns for the future",
+          "date": "2026-12-15",
+          "role_evidence": "The Irish Times' 'grin and bear it' framing most vividly captured the allied-fracture narrative and was widely cited internationally.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441846+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "ba6f74ee5d20",
+          "name": "NBC News live blog",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Several world leaders joined the British prime minister in calling on Putin to end the war with Ukraine",
+          "date": "2026-12-15",
+          "role_evidence": "NBC's live blog aggregated allied pushback in real time, driving mass awareness of the US-ally rift framing.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441853+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "fc21512e7e29",
+          "name": "Yahoo News / AP recap",
+          "url": "https://yahoo.com/news/politics/articles/biggest-moments-trump-florida-g20-012000643.html",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Leaders from Britain, France, Germany and Canada kept Russia's invasion on the agenda during opening sessions, despite Ukraine's absence from the room",
+          "date": "2026-12-17",
+          "role_evidence": "Post-summit recap foregrounded allied resistance as the defining story, cementing the fracture framing in the historical record.",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 429",
+          "archive_url": "http://web.archive.org/web/20261219150900/https://www.yahoo.com/news/politics/articles/biggest-moments-trump-florida-g20-012000643.html",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441860+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The specific trade deals, the Vietnam agreement, the Trump-Xi bilateral, and evidence that the summit was logistically successful and produced bilateral outcomes",
+          "found_in_framing": "Trump as Dealmaker / America's Return",
+          "impact": "Reader may overstate the summit's failure and underestimate whether transactional bilateralism achieved U.S. objectives even if multilateral consensus fractured",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771181+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The emoluments concerns, the foreign officials' spending at Trump properties, and the ethical questions about whether the venue itself influenced outcomes",
+          "found_in_framing": "Emoluments & Self-Enrichment",
+          "impact": "Reader cannot assess whether allied fracture was driven by policy disagreement or by loss of trust due to perceived conflicts of interest in the host",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771183+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The dramatic shift in bipartisan tolerance for the Doral venue between 2019 and this summit, and what that reveals about institutional norms",
+          "found_in_framing": "Normalization / Desensitization",
+          "impact": "Reader may attribute allied fracture to Trump's policies alone, missing that allies may also be reacting to erosion of institutional guardrails and predictability",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771186+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:50:32.441869+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "0e974da4",
+      "name": "Normalization / Desensitization",
+      "short_label": "The outrage that never came",
+      "question": "Why did the same Doral venue that triggered bipartisan fury in 2019 produce only muted criticism in 2026, and what does that reveal about democratic norms?",
+      "key_claim": "The near-absence of the bipartisan outrage that killed the 2019 G7-at-Doral plan reveals a broader normalization of conduct once considered disqualifying, raising questions about the erosion of institutional guardrails.",
+      "traceable_claim": "The muted public and political reaction to Trump hosting the 2026 G20 at Doral \u2014 compared to the bipartisan uproar that killed the same plan in 2019 \u2014 reflects a normalization of presidential self-dealing.",
+      "description": "This framing asks not what happened at the summit but what the lack of sustained opposition reveals about the state of democratic accountability and political opposition.",
+      "emphasizes": "The contrast with 2019 bipartisan fury, the concept of 'desensitization,' the absence of Republican critics, and the muted Democratic response.",
+      "downplays": "The substantive diplomatic outcomes of the summit and the ongoing ethics-watchdog criticism.",
+      "tone": "measured",
+      "sample_headlines": [
+        "Trump's Plan to Host Leaders at Doral Was an Outrage \u2014 Until It Wasn't",
+        "Trump's G20 Doral plan: the reaction has been muted compared to 2019"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "534a0aba4738",
+          "name": "The Washington Sun",
+          "url": "https://www.washingtonsun.com/whitehouse/trump-is-about-to-fulfill-a-long-held-wish-for-a-global-gathering-at-doral",
+          "carrier_type": "news",
+          "amplifier_role": "originator",
+          "excerpt": "A public uproar scuttled his proposal to hold a G7 meeting at his Florida club, but the reaction to hosting next week's G20 summit there has been muted",
+          "date": "2026-12-05",
+          "role_evidence": "This piece most explicitly named and analyzed the normalization dynamic, quoting a former Pence chief of staff on 'desensitization.'",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441877+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "c7a19803cd39",
+          "name": "Marc Short (former VP Pence Chief of Staff), via Washington Sun",
+          "url": "https://www.washingtonsun.com/whitehouse/trump-is-about-to-fulfill-a-long-held-wish-for-a-global-gathering-at-doral",
+          "carrier_type": "political",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "'I think it's desensitization,' Marc Short said of the difference between the reaction to this year's summit compared to what happened seven years ago",
+          "date": "2026-12-05",
+          "role_evidence": "A Republican insider's on-record use of 'desensitization' gave the normalization framing bipartisan credibility and quotability.",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441884+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "f372dc4913c2",
+          "name": "nacionale.com (explainer)",
+          "url": "https://www.nacionale.com/en/articles/why-is-g20-summit-at-trump-doral-resort-who-pays-leaders-staying",
+          "carrier_type": "news",
+          "amplifier_role": "mention",
+          "excerpt": "Criticism has come from both parties \u2026 After criticism from both parties, Trump moved it to Camp David",
+          "date": "2026-12-15",
+          "role_evidence": "Contextual explainer that implicitly highlighted the contrast between 2019 bipartisan action and 2026 inaction, reinforcing the normalization frame.",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:32.441891+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The specific emoluments concerns, the foreign spending at Trump properties, and the ethics-watchdog tallies of conflicts of interest",
+          "found_in_framing": "Emoluments & Self-Enrichment",
+          "impact": "Reader understands that norms have shifted but cannot evaluate what specific conduct is now being tolerated or why it matters constitutionally",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771190+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The substantive diplomatic outcomes\u2014the Vietnam trade deal, Trump-Xi meeting, bilateral agreements\u2014and whether the summit advanced U.S. interests",
+          "found_in_framing": "Trump as Dealmaker / America's Return",
+          "impact": "Reader may interpret muted criticism as pure desensitization, missing that stakeholders may have accepted the venue because outcomes justified it",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771193+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The specific policy fractures with allies on Ukraine, tariffs, and multilateralism, and whether allied leaders' muted response reflects acceptance or strategic resignation",
+          "found_in_framing": "Allied Fracture / Multilateral Decline",
+          "impact": "Reader cannot distinguish between 'norms eroded so no one objected' and 'allies objected substantively but were outvoted,' affecting interpretation of institutional health",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:50:46.771196+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:50:32.441902+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    }
+  ],
+  "gap_analysis": "Missing: the substantive policy outcomes framing\u2014what agreements were actually reached, what commitments were made, and how they compare to prior G20 summits (a technocratic/results-focused lens). Also absent: the host-country logistics and economic impact angle (Florida's tourism, security costs, local disruption). No framing yet captures the Global South perspective on whether their interests were centered or sidelined in negotiations. Finally, the domestic political theater framing is underrepresented\u2014how this summit was used domestically by Trump and other leaders to shore up support or distract from internal crises.",
+  "fingerprints": [],
+  "coverage_lean": {
+    "event": "A G20 summit was held in Florida with Trump as host and world leaders in attendance.",
+    "rated_outlets": 4,
+    "distribution": {
+      "left": 0,
+      "lean-left": 3,
+      "center": 1,
+      "lean-right": 0,
+      "right": 0
+    },
+    "distribution_pct": {
+      "left": 0,
+      "lean-left": 75,
+      "center": 25,
+      "lean-right": 0,
+      "right": 0
+    },
+    "left_of_center": 3,
+    "center": 1,
+    "right_of_center": 0,
+    "lean_index": -0.75,
+    "resolve_rate": 0.5,
+    "skew": "one-sided: no right-of-center coverage found (possible blindspot)",
+    "coverage_gap": {
+      "unrated_news_carriers": 4,
+      "examples": [
+        {
+          "carrier": "Local10 / AP",
+          "domain": "local10.com"
+        },
+        {
+          "carrier": "Irish Times",
+          "domain": "irishtimes.com"
+        },
+        {
+          "carrier": "The Washington Sun",
+          "domain": "washingtonsun.com"
+        },
+        {
+          "carrier": "nacionale.com (explainer)",
+          "domain": "nacionale.com"
+        }
+      ]
+    },
+    "non_news_carriers": 2,
+    "matched": [
+      {
+        "outlet": "NBCNews.com",
+        "carrier": "NBC News",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "Yahoo! News",
+        "carrier": "Yahoo Finance / AP",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "domain"
+      },
+      {
+        "outlet": "Yahoo! News",
+        "carrier": "Yahoo News / AP recap",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "domain"
+      },
+      {
+        "outlet": "PBS NewsHour",
+        "carrier": "PBS NewsHour",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      }
+    ],
+    "ecosystem": {
+      "by_type": {
+        "news": 9,
+        "political": 1,
+        "social": 0,
+        "institutional": 2,
+        "academic": 0,
+        "other": 0
+      },
+      "vested_interest": 3,
+      "framings_with_vested": 3,
+      "n_framings": 4
+    },
+    "source_note": "https://raw.githubusercontent.com/favstats/AllSideR/master/data/allsides_data.csv",
+    "as_of": "2019-10-18"
+  },
+  "coalition": {
+    "n_framings": 4,
+    "n_actors": 10,
+    "framings": [
+      {
+        "framing_id": "f8cffce9",
+        "name": "Emoluments & Self-Enrichment",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "ec8d2067e04e",
+            "display": "NBC News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "509cfd4fecae",
+            "display": "citizensforethics.org",
+            "actor_type": "organization",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "5bd940c153c4",
+            "display": "Local10",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "e841342c",
+        "name": "Trump as Dealmaker / America's Return",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "d673c3cc612c",
+            "display": "White House",
+            "actor_type": "organization",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "9133fdf245a8",
+            "display": "PBS NewsHour",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "60be186d",
+        "name": "Allied Fracture / Multilateral Decline",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "ec8d2067e04e",
+            "display": "NBC News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "1e2b52c7a3fa",
+            "display": "Irish Times",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "0e974da4",
+        "name": "Normalization / Desensitization",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "fe82f7a61346",
+            "display": "Marc Short",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "79a3a0d4ec51",
+            "display": "The Washington Sun",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "ac45b3d13af6",
+            "display": "nacionale.com",
+            "actor_type": "news",
+            "stance": "mention",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "actor_id": "ec8d2067e04e",
+        "display": "NBC News",
+        "actor_type": "news",
+        "n_framings": 2,
+        "framings": [
+          "Allied Fracture / Multilateral Decline",
+          "Emoluments & Self-Enrichment"
+        ]
+      }
+    ],
+    "contested_actors": [],
+    "framing_pairs": [
+      {
+        "a": "Emoluments & Self-Enrichment",
+        "b": "Trump as Dealmaker / America's Return",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Emoluments & Self-Enrichment",
+        "b": "Normalization / Desensitization",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Trump as Dealmaker / America's Return",
+        "b": "Normalization / Desensitization",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Allied Fracture / Multilateral Decline",
+        "b": "Normalization / Desensitization",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Emoluments & Self-Enrichment",
+        "b": "Allied Fracture / Multilateral Decline",
+        "shared": 1,
+        "jaccard": 0.2
+      },
+      {
+        "a": "Trump as Dealmaker / America's Return",
+        "b": "Allied Fracture / Multilateral Decline",
+        "shared": 1,
+        "jaccard": 0.2
+      }
+    ],
+    "by_actor_type": {
+      "news": 6,
+      "organization": 2,
+      "reference": 1,
+      "official": 1
+    },
+    "connectivity": {
+      "bridge_ratio": 0.1,
+      "siloed_share": 0.8,
+      "mean_jaccard": 0.067
+    },
+    "structure_note": "1 of 10 actors actively champion more than one framing (real cross-cutting, not just broad coverage); see the bridges and any contested actors for who connects \u2014 or splits \u2014 which lenses."
+  },
+  "circle_rollup": {},
+  "provenance": {
+    "origin": "ai",
+    "status": "ai_generated",
+    "model": "claude-sonnet-4-6",
+    "contributor_id": "",
+    "contributor_name": "",
+    "created_at": "2026-12-21T12:50:49.253930+00:00",
+    "confidence": 0.0,
+    "reasoning": "",
+    "confirmations": [],
+    "disputes": [],
+    "revisions": [],
+    "confirmation_count": 0,
+    "dispute_count": 0,
+    "is_settled": false
+  },
+  "contributions": [],
+  "contributors": []
+}

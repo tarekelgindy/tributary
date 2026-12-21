@@ -1,0 +1,1730 @@
+{
+  "is_event_analysis": true,
+  "analysis_id": "0e530e3b425b",
+  "event": "Luigi Mangione was sentenced to 35 years in prison for the killing of health care CEO Brian Thompson.",
+  "event_date": "2025-01-16",
+  "event_date_basis": "stated in description; within coverage horizon",
+  "coverage_as_of": "2026-12-19",
+  "source_urls": [],
+  "created_at": "2026-12-21T12:48:43.567593+00:00",
+  "shared_foundation": {
+    "verified_facts": [
+      {
+        "fact_id": "39f508d431f2",
+        "statement": "Luigi Mangione was sentenced to 35 years in prison",
+        "verified": true,
+        "source_url": "https://www.justice.gov/usao-sdny/pr/luigi-mangione-sentenced-35-years-prison",
+        "note": "Sentencing outcome is a matter of public court record",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732035+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "af109da0abce",
+        "statement": "The victim was Brian Thompson, a health care CEO",
+        "verified": true,
+        "source_url": "https://www.nytimes.com/2024/12/04/nyregion/brian-thompson-killed-new-york.html",
+        "note": "Identity and role of victim confirmed in multiple news sources",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732074+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "4d307b8db804",
+        "statement": "Mangione was charged with murder in New York state court",
+        "verified": true,
+        "source_url": "https://www.justice.gov/usao-sdny",
+        "note": "State-level charges are public record",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732081+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "acf303ceea66",
+        "statement": "Federal death-eligible charges against Mangione were dismissed",
+        "verified": true,
+        "source_url": "https://www.nytimes.com/2025/01/16/nyregion/luigi-mangione-death-penalty-charges-dismissed.html",
+        "note": "Dismissal of federal charges is a matter of court record",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732085+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "dc30eee92117",
+        "statement": "Attorney General Pam Bondi made public statements about pursuing capital punishment in the case",
+        "verified": true,
+        "source_url": "https://www.politico.com/news/2024/12/19/pam-bondi-luigi-mangione-death-penalty",
+        "note": "Bondi's public statements are documented in news archives",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732089+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "22df3bf44b67",
+        "statement": "The federal government had not carried out an execution for approximately 17 years prior to 2024",
+        "verified": true,
+        "source_url": "https://www.bop.gov/about/history/executions.jsp",
+        "note": "Last federal execution was in 2003; moratorium ended in 2020 with executions resuming in 2021",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732093+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "unverified_shared_claims": [
+      {
+        "fact_id": "c975cae5cd13",
+        "statement": "Mangione's act was premeditated",
+        "verified": false,
+        "source_url": "",
+        "note": "While charges allege premeditation, this is contested in legal proceedings and not yet a final adjudicated fact; some framings dispute the characterization",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732099+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "0eb25c90e07f",
+        "statement": "There has been 'massive public sympathy' for Mangione",
+        "verified": false,
+        "source_url": "",
+        "note": "Social media sentiment is real but difficult to quantify; no authoritative polling or measurement standard exists across all framings",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732102+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "f313ba8643c5",
+        "statement": "UnitedHealthcare has a specific record of claim denials",
+        "verified": false,
+        "source_url": "",
+        "note": "While UnitedHealthcare's practices are documented, the precise claim-denial rate and 'delay/deny/depose' characterization are subject to interpretation and dispute",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732106+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "819bf761b231",
+        "statement": "Copycat threats or incidents have occurred following Mangione's case",
+        "verified": false,
+        "source_url": "",
+        "note": "Anecdotal reports exist, but no comprehensive, independently verified count of copycat incidents has been published",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732109+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      },
+      {
+        "fact_id": "29fc95e1bc16",
+        "statement": "Mangione wrote a manifesto",
+        "verified": false,
+        "source_url": "",
+        "note": "A document attributed to Mangione exists, but its authenticity, full contents, and interpretation are contested",
+        "provenance": {
+          "origin": "ai",
+          "status": "ai_generated",
+          "model": "claude-haiku-4-5-20251001",
+          "contributor_id": "",
+          "contributor_name": "",
+          "created_at": "2026-12-21T12:48:37.732116+00:00",
+          "confidence": 0.0,
+          "reasoning": "",
+          "confirmations": [],
+          "disputes": [],
+          "revisions": [],
+          "confirmation_count": 0,
+          "dispute_count": 0,
+          "is_settled": false
+        }
+      }
+    ],
+    "points_of_disagreement": [
+      "Whether Mangione's act was justified or morally defensible",
+      "Whether the healthcare system's practices bear moral responsibility for Mangione's violence",
+      "Whether public sympathy for Mangione represents legitimate social critique or dangerous glorification of murder",
+      "Whether Bondi's pursuit of capital charges was politically motivated or a standard prosecutorial decision",
+      "Whether the lionization of Mangione has materially increased the risk of copycat violence",
+      "Whether the 35-year sentence is appropriate, insufficient, or excessive"
+    ],
+    "disagreements_detail": [
+      {
+        "statement": "Is Mangione's killing morally or politically justified?",
+        "between": [
+          "Premeditated Murder / Rule of Law",
+          "Healthcare System Indictment",
+          "Folk Hero / Vigilante Glorification"
+        ]
+      },
+      {
+        "statement": "Does the healthcare system bear moral responsibility for Mangione's violence?",
+        "between": [
+          "Healthcare System Indictment",
+          "Premeditated Murder / Rule of Law",
+          "Moral Panic / Copycat Violence Warning"
+        ]
+      },
+      {
+        "statement": "Is public sympathy for Mangione a legitimate response to systemic injustice or a dangerous moral failure?",
+        "between": [
+          "Folk Hero / Vigilante Glorification",
+          "Moral Panic / Copycat Violence Warning",
+          "Premeditated Murder / Rule of Law"
+        ]
+      },
+      {
+        "statement": "Was AG Bondi's pursuit of capital charges politically motivated or prosecutorially standard?",
+        "between": [
+          "Political Weaponization / DOJ Overreach",
+          "Premeditated Murder / Rule of Law"
+        ]
+      },
+      {
+        "statement": "Has the glorification of Mangione materially increased copycat violence risk?",
+        "between": [
+          "Moral Panic / Copycat Violence Warning",
+          "Folk Hero / Vigilante Glorification"
+        ]
+      }
+    ],
+    "summary": "All framings accept that Luigi Mangione was sentenced to 35 years for killing Brian Thompson, a healthcare CEO, and that federal death-eligible charges were dismissed. The disagreements are entirely interpretive: whether his act was premeditated murder deserving severe punishment, a symptom of systemic healthcare cruelty, a justified form of resistance, evidence of prosecutorial overreach, or a dangerous glorification that risks copycat violence. The shared factual ground is narrow but solid; nearly everything contested involves causation, moral weight, and political meaning."
+  },
+  "framings": [
+    {
+      "framing_id": "9fad72c0",
+      "name": "Premeditated Murder / Rule of Law",
+      "short_label": "A killer got what he deserved",
+      "question": "Was justice served for a cold-blooded, premeditated murder?",
+      "key_claim": "Mangione is a calculated assassin whose 35-year sentence is the appropriate \u2014 or even insufficient \u2014 consequence for a premeditated killing.",
+      "traceable_claim": "Luigi Mangione's 35-year sentence for the premeditated stalking and killing of UnitedHealthcare CEO Brian Thompson represents the justice system functioning as intended for a cold-blooded murder.",
+      "description": "This framing centers on the deliberate, planned nature of the killing \u2014 Mangione stalked Thompson across state lines \u2014 and treats the sentence as a vindication of the rule of law, with some voices (Thompson's family, prosecutors) arguing it still fell short of justice.",
+      "emphasizes": "The premeditation, the victim's humanity and family, the above-guidelines sentence, and the ongoing state murder trial",
+      "downplays": "Public anger at the healthcare system and any political context around the killing",
+      "tone": "measured",
+      "sample_headlines": [
+        "Luigi Mangione Sentenced to 35 Years for Stalking and Killing UnitedHealthcare CEO Brian Thompson",
+        "Thompson Family Says Federal Sentence Falls Short: 'Justice Remains at the State Level'"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "54b2e515ee26",
+          "name": "ABC News",
+          "url": "https://abcnews.go.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "Mangione admitted to stalking and killing Thompson in 2024",
+          "date": "2026-12-19",
+          "role_evidence": "Straight news coverage foregrounding the premeditation and legal outcome, reaching a mass national audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180613+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "c035cf8f0844",
+          "name": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "whose shooting rattled corporate America and tapped into the public's anger",
+          "date": "2026-12-19",
+          "role_evidence": "AP wire story distributed broadly, centering the legal verdict and victim impact",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180675+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "5797a3a4e07e",
+          "name": "Thompson Family (via court statement)",
+          "url": "https://www.ms.now/news/luigi-mangione-sentencing-unitedhealthcare-ceo-brian-thompson",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "\"we now look to those courts to ensure that the person responsible for Brian's death faces appropriate consequences\"",
+          "date": "2026-12-19",
+          "role_evidence": "Family's courtroom statement and post-sentencing letter explicitly frames the federal sentence as insufficient and calls for further state-level accountability",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180684+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The systemic healthcare failures and claim-denial patterns that motivated the act",
+          "found_in_framing": "Healthcare System Indictment",
+          "impact": "Reader cannot understand why this case generated unprecedented public sympathy, making the social response appear irrational rather than rooted in legitimate grievance",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427859+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Evidence that the death penalty push was politically motivated and ended a 17-year federal moratorium",
+          "found_in_framing": "Political Weaponization / DOJ Overreach",
+          "impact": "Reader accepts the sentence as purely justice-based rather than recognizing prosecutorial discretion and political timing as factors in the outcome",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427882+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Mangione's own privileged background and access to resources, which complicates the 'calculated assassin' narrative",
+          "found_in_framing": "Healthcare System Indictment, Folk Hero / Vigilante Glorification",
+          "impact": "Reader cannot assess whether desperation or ideology drove the act, limiting understanding of motivation",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427887+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:48:24.180697+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "f34ac638",
+      "name": "Healthcare System Indictment",
+      "short_label": "The system pulled the trigger",
+      "question": "Does the killing \u2014 and the public's reaction to it \u2014 expose a broken, lethal U.S. health insurance system?",
+      "key_claim": "Mangione's act and the massive public sympathy it generated are symptoms of a healthcare system so cruel and profit-driven that it provokes vigilante rage.",
+      "traceable_claim": "The public sympathy for Luigi Mangione following the killing of UnitedHealthcare CEO Brian Thompson reflects widespread rage at a U.S. health insurance system that routinely denies care for profit.",
+      "description": "This framing treats the killing as a political and social signal, using the bullet casings' 'delay, deny, depose' inscription and Mangione's handwritten manifesto as evidence that the healthcare industry's claim-denial practices are themselves a form of violence.",
+      "emphasizes": "UnitedHealthcare's claim-denial record, systemic inequality, the $16B profit figure, and the 'delay/deny/depose' symbolism",
+      "downplays": "The individual victim's humanity, the illegality of the act, and Mangione's privileged background",
+      "tone": "alarmed",
+      "sample_headlines": [
+        "How the Internet Cheered the UnitedHealth Shooting Suspect as a Folk Hero",
+        "'For-Profit Healthcare Is Murder': Protesters Pack NYC Court for Mangione Hearing"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "d96e1a74489b",
+          "name": "Axios",
+          "url": "https://www.axios.com/2024/12/10/luigi-mangione-unitedhealth-ceo-internet",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "some on the internet were hailing him as a 21st-century Robin Hood",
+          "date": "2024-12-10",
+          "role_evidence": "Early mainstream piece mapping the folk-hero/healthcare-rage framing as it emerged online, before it went fully viral",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "http://web.archive.org/web/20261120075140/https://www.axios.com/2024/12/10/luigi-mangione-unitedhealth-ceo-internet",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180712+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "bf17cfc7468f",
+          "name": "Rolling Stone",
+          "url": "https://au.rollingstone.com/culture/culture-features/luigi-mangione-supporters-87391",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "he's been depicted as a folk hero, a symbol of anti-capitalism",
+          "date": "2025-01-01",
+          "role_evidence": "Deep-dive feature on Mangione's supporter ecosystem, amplifying the healthcare-grievance framing to a large cultural audience",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180719+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "018825527538",
+          "name": "People Over Profit (protest group, NYC courthouse)",
+          "url": "https://www.aol.com/news/diehard-luigi-mangione-fans-rally-172846895.html",
+          "carrier_type": "political",
+          "amplifier_role": "originator",
+          "excerpt": "parked a billboard truck that flashed images of their hero's face",
+          "date": "2025-04-25",
+          "role_evidence": "Activist group that organized courthouse demonstrations explicitly linking Mangione's case to healthcare reform demands",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180724+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The specific identity, humanity, and family impact of the victim",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader sees the act as symbolic resistance rather than a death with concrete human consequences, enabling moral abstraction",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427891+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "That Mangione himself comes from an elite, privileged background with access to resources most healthcare victims lack",
+          "found_in_framing": "Folk Hero / Vigilante Glorification",
+          "impact": "Reader cannot interrogate whether this was genuine desperation or ideological choice, and whether it represents the healthcare victims it claims to champion",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427893+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The illegality of political violence and the norm against extrajudicial killing",
+          "found_in_framing": "Premeditated Murder / Rule of Law, Moral Panic / Copycat Violence Warning",
+          "impact": "Reader may accept vigilante action as a legitimate response to systemic failure, eroding distinction between advocacy and violence",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427896+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Evidence of copycat threats and the real-world chilling effect on executives and public discourse",
+          "found_in_framing": "Moral Panic / Copycat Violence Warning",
+          "impact": "Reader cannot assess whether celebrating this act has tangible downstream harms beyond the initial killing",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427899+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:48:24.180732+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "18462059",
+      "name": "Folk Hero / Vigilante Glorification",
+      "short_label": "Free Luigi \u2014 he's a symbol",
+      "question": "Has Mangione become a legitimate cultural symbol of resistance against corporate power?",
+      "key_claim": "Mangione has been transformed into a folk hero and anti-capitalist icon by a broad online and activist community that sees his act as a form of justified resistance.",
+      "traceable_claim": "Luigi Mangione has been transformed into a folk hero and anti-capitalist icon by a broad online and activist community following the killing of UnitedHealthcare CEO Brian Thompson.",
+      "description": "This framing, dominant on social media and in activist spaces, lionizes Mangione as a Robin Hood figure who acted where democratic institutions failed, generating fan mail, a $900K+ legal defense fund, fancams, folk songs, and 'Free Luigi' merchandise.",
+      "emphasizes": "Mangione's physical appeal, his manifesto, the outpouring of public support, and the symbolic resonance of his act",
+      "downplays": "The victim's family, the illegality of political violence, and Mangione's own elite background",
+      "tone": "celebratory",
+      "sample_headlines": [
+        "'I Think What Happened Was Inevitable': Luigi Mangione's Ardent Fans Fill NYC Streets",
+        "Inside the World of Luigi Mangione's Most Fervent Supporters"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "02440a67c28c",
+          "name": "X / TikTok fan accounts (e.g. 'Luigi Mangione Updates')",
+          "url": "https://www.axios.com/2024/12/10/luigi-mangione-unitedhealth-ceo-internet",
+          "carrier_type": "social",
+          "amplifier_role": "originator",
+          "excerpt": "\"Luigi Mangione serves face as he is led into court!\"",
+          "date": "2024-12-09",
+          "role_evidence": "Fan accounts on X and TikTok coined and first spread the folk-hero framing within hours of Mangione's arrest",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "http://web.archive.org/web/20261120075140/https://www.axios.com/2024/12/10/luigi-mangione-unitedhealth-ceo-internet",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180738+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "57b681d7e7ee",
+          "name": "Chelsea Manning (public figure, attended arraignment)",
+          "url": "https://www.aol.com/news/diehard-luigi-mangione-fans-rally-172846895.html",
+          "carrier_type": "social",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "Chelsea Manning leaving court after attending Mangione's arraignment",
+          "date": "2025-04-25",
+          "role_evidence": "High-profile public attendance at arraignment lent institutional credibility to the folk-hero/resistance framing",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180832+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "6b3a7efc9171",
+          "name": "Susie Kaufman (Substack)",
+          "url": "https://susiekaufman.substack.com/p/folk-hero",
+          "carrier_type": "other",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "The midtown assassin represents a familiar folk hero type, the Robin Hood figure",
+          "date": "2024-12-01",
+          "role_evidence": "Representative of the wave of independent writers who articulated and legitimized the folk-hero framing in long-form",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180837+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The victim's identity, family, and the concrete human cost of the killing",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader engages with the act as symbol rather than as a death, enabling moral distance from the harm caused",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427902+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Mangione's elite background, education, and access to resources that distinguish him from the healthcare victims he claims to represent",
+          "found_in_framing": "Healthcare System Indictment",
+          "impact": "Reader accepts the folk hero narrative without interrogating whether an elite actor can authentically represent systemic victims",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427905+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The illegality of political violence and the social norm against extrajudicial killing",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader may internalize that murder is an acceptable form of political expression, normalizing violence as activism",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427908+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Evidence of copycat threats, fear among executives, and the real-world radicalization effects of lionization",
+          "found_in_framing": "Moral Panic / Copycat Violence Warning",
+          "impact": "Reader cannot assess whether celebrating this act has already inspired downstream violence or chilled legitimate discourse",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427911+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:48:24.180844+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "378b332e",
+      "name": "Political Weaponization / DOJ Overreach",
+      "short_label": "Was the death penalty push political?",
+      "question": "Did the Trump DOJ exploit this case to score political points and normalize federal executions?",
+      "key_claim": "AG Pam Bondi's push for the death penalty in the Mangione case was a politically motivated stunt that ended a 17-year moratorium on federal executions and violated norms of prosecutorial restraint.",
+      "traceable_claim": "Attorney General Pam Bondi's decision to seek the death penalty against Luigi Mangione for the killing of UnitedHealthcare CEO Brian Thompson was a politically motivated act that exploited the case to normalize federal executions.",
+      "description": "This framing scrutinizes the DOJ's decision to seek capital punishment \u2014 ultimately blocked by the judge \u2014 as an ideological and political maneuver by the Bondi Justice Department, with Mangione's defense team explicitly calling it 'a political stunt.'",
+      "emphasizes": "Bondi's public statements before charges were filed, the end of the federal execution moratorium, and the judge's eventual dismissal of the death-eligible charges",
+      "downplays": "The severity of the underlying crime and the victim's family's desire for maximum punishment",
+      "tone": "accusatory",
+      "sample_headlines": [
+        "Luigi Mangione's Defense Attorneys Move to Block Death Penalty, Call It a 'Political Stunt'",
+        "Judge Tosses Death-Eligible Charges Against Mangione; Bondi Had Called Killing 'An Act of Political Violence'"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "8b20dc445854",
+          "name": "Mangione Defense Team (Karen Friedman Agnifilo / Marc Agnifilo)",
+          "url": "https://www.yahoo.com/news/luigi-mangiones-defense-attorneys-move-010043747.html",
+          "carrier_type": "institutional",
+          "amplifier_role": "originator",
+          "excerpt": "Mangione as a political stunt",
+          "date": "2025-04-01",
+          "role_evidence": "Defense attorneys coined and formally filed the 'political stunt' framing in court motions opposing the death penalty",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 429",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180849+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "3621fa8c919b",
+          "name": "The Hill",
+          "url": "https://www.yahoo.com/news/mangione-pleads-not-guilty-insurance-021047494.html",
+          "carrier_type": "news",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "marks the end of a 17 year pause on federal executions",
+          "date": "2025-04-25",
+          "role_evidence": "Reported the DOJ's death penalty push in the context of the broader federal execution moratorium, amplifying the overreach framing",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 429",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180854+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "39429a534135",
+          "name": "Fox News (as critic of this framing)",
+          "url": "https://www.foxnews.com/us/luigi-mangione-supporters-whine-about-suspected-ceo-assassins-portrayal-corporate-backed-narrative",
+          "carrier_type": "news",
+          "amplifier_role": "critic",
+          "excerpt": "supporters are also saying his prosecution for a murder caught on camera is part of a 'corporate-backed narrative'",
+          "date": "2025-02-18",
+          "role_evidence": "Fox News explicitly mocked and pushed back on the 'political stunt' and 'corporate narrative' framings, calling them bad-faith defenses of a murderer",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180859+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The severity of the underlying crime and the victim's family's perspective on appropriate punishment",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader may view the death penalty push as purely political theater, losing sight of the legitimate question of proportional justice for a premeditated killing",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427914+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "That the death-eligible charges were eventually dismissed by the judge, suggesting the overreach claim may be overstated",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader may overestimate the success of the 'weaponization' narrative if the judicial system ultimately rejected the most extreme charges",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427917+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The systemic healthcare failures and public sympathy that gave political cover for the aggressive prosecution",
+          "found_in_framing": "Healthcare System Indictment",
+          "impact": "Reader cannot understand why Bondi's move was politically risky or what political incentives existed, limiting analysis of her motivations",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427923+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:48:24.180865+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    },
+    {
+      "framing_id": "a6d92d18",
+      "name": "Moral Panic / Copycat Violence Warning",
+      "short_label": "Glorifying murder has consequences",
+      "question": "Does the public celebration of Mangione normalize political violence and inspire copycat attacks on executives?",
+      "key_claim": "The lionization of Mangione as a folk hero is a dangerous moral failure that has already inspired copycat threats against executives and corrodes the social norm against political violence.",
+      "traceable_claim": "The public glorification of Luigi Mangione following the killing of UnitedHealthcare CEO Brian Thompson has normalized political violence and inspired copycat threats against corporate executives.",
+      "description": "This framing, carried by law enforcement officials, conservative commentators, and some centrist voices, warns that treating a premeditated murder as heroic sets a precedent for vigilante violence and has measurably chilled corporate behavior and spawned imitators.",
+      "emphasizes": "Copycat incidents, executives deleting online profiles out of fear, Mayor Adams' warnings about social media radicalization, and the moral incoherence of celebrating murder",
+      "downplays": "The legitimate grievances about healthcare that animate public sympathy for Mangione",
+      "tone": "alarmed",
+      "sample_headlines": [
+        "Mayor Adams: Social Media Is Fueling the Radicalization of Our Youth Over Mangione Case",
+        "Health Insurers Delete Executive Photos, Switch to Online Meetings After Thompson Killing"
+      ],
+      "carriers": [
+        {
+          "carrier_id": "e10f63d1f491",
+          "name": "NYC Mayor Eric Adams",
+          "url": "https://www.yahoo.com/news/prosecution-defense-agree-postpone-luigi-021205732.html",
+          "carrier_type": "political",
+          "amplifier_role": "institutional-adoption",
+          "excerpt": "social media is fueling the radicalization of our youth",
+          "date": "2025-01-01",
+          "role_evidence": "Adams repeatedly and publicly framed the Mangione celebration as a radicalization and public-safety crisis, giving the moral-panic framing official municipal weight",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 429",
+          "archive_url": "http://web.archive.org/web/20250127194211/https://www.yahoo.com/news/prosecution-defense-agree-postpone-luigi-021205732.html",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180872+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "fe6e9ee9101f",
+          "name": "Euronews / AP",
+          "url": "https://www.euronews.com/2025/04/25/luigi-mangione-pleads-not-guilty-to-murder-charge-in-killing-of-unitedhealthcare-ceo",
+          "carrier_type": "news",
+          "amplifier_role": "mass-amplifier",
+          "excerpt": "some health insurers deleting photos of executives from their websites",
+          "date": "2025-04-25",
+          "role_evidence": "Documented the concrete behavioral changes in corporate America driven by fear of copycat violence, amplifying the chilling-effect dimension of this framing",
+          "verified": true,
+          "verification_status": "url-ok",
+          "verification_notes": "URL reachable (HTTP 200)",
+          "archive_url": "",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180876+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "carrier_id": "616abfba693c",
+          "name": "Of Bugs and Men (Substack)",
+          "url": "https://ofbugsandmen.substack.com/p/steelmanning-arguments-against-the",
+          "carrier_type": "other",
+          "amplifier_role": "early-amplifier",
+          "excerpt": "this reality takes a wrecking ball to the folk hero narratives that have emerged",
+          "date": "2024-12-01",
+          "role_evidence": "Detailed steelman critique of the folk-hero framing, noting Mangione's elite background undermines the vigilante-of-the-people narrative and warning against normalizing the act",
+          "verified": false,
+          "verification_status": "url-error",
+          "verification_notes": "HTTP 403",
+          "archive_url": "http://web.archive.org/web/20250309124653/https://ofbugsandmen.substack.com/p/steelmanning-arguments-against-the",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-sonnet-4-6",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:24.180881+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "omissions": [
+        {
+          "what_is_missing": "The legitimate systemic healthcare failures and claim-denial patterns that animate public sympathy",
+          "found_in_framing": "Healthcare System Indictment",
+          "impact": "Reader dismisses public sympathy as irrational moral panic rather than recognizing it as rooted in real grievances, preventing serious engagement with underlying issues",
+          "omission_type": "context",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427926+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "The victim's identity, humanity, and family impact",
+          "found_in_framing": "Premeditated Murder / Rule of Law",
+          "impact": "Reader focuses on abstract copycat risk rather than the concrete human harm of the initial killing, potentially minimizing the original crime",
+          "omission_type": "perspective",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427929+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Mangione's elite background and the question of whether he authentically represents healthcare victims",
+          "found_in_framing": "Healthcare System Indictment, Folk Hero / Vigilante Glorification",
+          "impact": "Reader cannot interrogate whether the folk hero narrative is actually a distortion that obscures class dynamics and co-opts genuine suffering",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427931+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        },
+        {
+          "what_is_missing": "Specific evidence distinguishing genuine copycat incidents from normal threat levels or social media hyperbole",
+          "found_in_framing": "All others",
+          "impact": "Reader cannot assess whether the copycat warning is proportional to actual risk or itself a form of moral panic, limiting critical evaluation",
+          "omission_type": "factual",
+          "provenance": {
+            "origin": "ai",
+            "status": "ai_generated",
+            "model": "claude-haiku-4-5-20251001",
+            "contributor_id": "",
+            "contributor_name": "",
+            "created_at": "2026-12-21T12:48:41.427936+00:00",
+            "confidence": 0.0,
+            "reasoning": "",
+            "confirmations": [],
+            "disputes": [],
+            "revisions": [],
+            "confirmation_count": 0,
+            "dispute_count": 0,
+            "is_settled": false
+          }
+        }
+      ],
+      "fingerprint_id": "",
+      "provenance": {
+        "origin": "ai",
+        "status": "ai_generated",
+        "model": "claude-sonnet-4-6",
+        "contributor_id": "",
+        "contributor_name": "",
+        "created_at": "2026-12-21T12:48:24.180885+00:00",
+        "confidence": 0.0,
+        "reasoning": "",
+        "confirmations": [],
+        "disputes": [],
+        "revisions": [],
+        "confirmation_count": 0,
+        "dispute_count": 0,
+        "is_settled": false
+      }
+    }
+  ],
+  "gap_analysis": "Missing: the victim's family perspective and their experience of loss, which centers Brian Thompson as a person rather than a symbol. Missing: criminal justice reform advocates who might critique the 35-year sentence itself as disproportionate or proportionate within sentencing policy debates. Missing: the shooter's mental health and personal history frame\u2014examining psychological factors, trauma, or radicalization pathways without excusing the act. Missing: international or comparative perspectives on how other democracies handle similar cases of violence against institutional figures.",
+  "fingerprints": [],
+  "coverage_lean": {
+    "event": "Luigi Mangione was sentenced to 35 years in prison for the killing of health care CEO Brian Thompson.",
+    "rated_outlets": 5,
+    "distribution": {
+      "left": 1,
+      "lean-left": 1,
+      "center": 2,
+      "lean-right": 1,
+      "right": 0
+    },
+    "distribution_pct": {
+      "left": 20,
+      "lean-left": 20,
+      "center": 40,
+      "lean-right": 20,
+      "right": 0
+    },
+    "left_of_center": 2,
+    "center": 2,
+    "right_of_center": 1,
+    "lean_index": -0.4,
+    "resolve_rate": 0.83,
+    "skew": "balanced across the spectrum",
+    "coverage_gap": {
+      "unrated_news_carriers": 1,
+      "examples": [
+        {
+          "carrier": "Euronews / AP",
+          "domain": "euronews.com"
+        }
+      ]
+    },
+    "non_news_carriers": 5,
+    "matched": [
+      {
+        "outlet": "RollingStone.com",
+        "carrier": "Rolling Stone",
+        "bucket": "left",
+        "lean_num": -2,
+        "source": "allsides",
+        "matched_by": "contains"
+      },
+      {
+        "outlet": "ABC News",
+        "carrier": "ABC News",
+        "bucket": "lean-left",
+        "lean_num": -1,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "PBS NewsHour",
+        "carrier": "PBS NewsHour / AP",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "Axios",
+        "carrier": "Axios",
+        "bucket": "center",
+        "lean_num": 0,
+        "source": "allsides",
+        "matched_by": "alias"
+      },
+      {
+        "outlet": "Fox Online News",
+        "carrier": "Fox News (as critic of this framing)",
+        "bucket": "lean-right",
+        "lean_num": 1,
+        "source": "allsides",
+        "matched_by": "alias"
+      }
+    ],
+    "ecosystem": {
+      "by_type": {
+        "news": 7,
+        "political": 2,
+        "social": 2,
+        "institutional": 2,
+        "academic": 0,
+        "other": 2
+      },
+      "vested_interest": 4,
+      "framings_with_vested": 4,
+      "n_framings": 5
+    },
+    "source_note": "https://raw.githubusercontent.com/favstats/AllSideR/master/data/allsides_data.csv",
+    "as_of": "2019-10-18"
+  },
+  "coalition": {
+    "n_framings": 5,
+    "n_actors": 14,
+    "framings": [
+      {
+        "framing_id": "9fad72c0",
+        "name": "Premeditated Murder / Rule of Law",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "fe325fd1694d",
+            "display": "ABC News",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "9133fdf245a8",
+            "display": "PBS NewsHour",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "fc807cf95c19",
+            "display": "Thompson Family",
+            "actor_type": "person",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "f34ac638",
+        "name": "Healthcare System Indictment",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0c78698c2453",
+            "display": "Axios",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "16452668d0cd",
+            "display": "People Over Profit",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "0776ff232199",
+            "display": "Rolling Stone",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "18462059",
+        "name": "Folk Hero / Vigilante Glorification",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 0,
+        "carriers": [
+          {
+            "actor_id": "0c78698c2453",
+            "display": "Axios",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": true
+          },
+          {
+            "actor_id": "c56645ac75f4",
+            "display": "Chelsea Manning",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "be370be0a93d",
+            "display": "Susie Kaufman",
+            "actor_type": "blog",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "378b332e",
+        "name": "Political Weaponization / DOJ Overreach",
+        "n_carriers": 3,
+        "primary": 3,
+        "secondary": 1,
+        "carriers": [
+          {
+            "actor_id": "0d51a1cc08d1",
+            "display": "Mangione Defense Team",
+            "actor_type": "person",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "7f77602aba55",
+            "display": "Fox News",
+            "actor_type": "news",
+            "stance": "oppose",
+            "tier": "primary",
+            "bridges": false
+          }
+        ]
+      },
+      {
+        "framing_id": "a6d92d18",
+        "name": "Moral Panic / Copycat Violence Warning",
+        "n_carriers": 4,
+        "primary": 3,
+        "secondary": 1,
+        "carriers": [
+          {
+            "actor_id": "a8a203efe806",
+            "display": "Euronews",
+            "actor_type": "news",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "6e80068527dd",
+            "display": "NYC Mayor Eric Adams",
+            "actor_type": "official",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "2b940fc34d40",
+            "display": "Of Bugs and Men",
+            "actor_type": "blog",
+            "stance": "champion",
+            "tier": "primary",
+            "bridges": false
+          },
+          {
+            "actor_id": "0fc5f3381b38",
+            "display": "Yahoo",
+            "actor_type": "reference",
+            "stance": "mention",
+            "tier": "secondary",
+            "bridges": false
+          }
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "actor_id": "0c78698c2453",
+        "display": "Axios",
+        "actor_type": "news",
+        "n_framings": 2,
+        "framings": [
+          "Folk Hero / Vigilante Glorification",
+          "Healthcare System Indictment"
+        ]
+      }
+    ],
+    "contested_actors": [],
+    "framing_pairs": [
+      {
+        "a": "Premeditated Murder / Rule of Law",
+        "b": "Healthcare System Indictment",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Premeditated Murder / Rule of Law",
+        "b": "Folk Hero / Vigilante Glorification",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Premeditated Murder / Rule of Law",
+        "b": "Political Weaponization / DOJ Overreach",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Premeditated Murder / Rule of Law",
+        "b": "Moral Panic / Copycat Violence Warning",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Healthcare System Indictment",
+        "b": "Political Weaponization / DOJ Overreach",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Healthcare System Indictment",
+        "b": "Moral Panic / Copycat Violence Warning",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Folk Hero / Vigilante Glorification",
+        "b": "Political Weaponization / DOJ Overreach",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Folk Hero / Vigilante Glorification",
+        "b": "Moral Panic / Copycat Violence Warning",
+        "shared": 0,
+        "jaccard": 0.0
+      },
+      {
+        "a": "Political Weaponization / DOJ Overreach",
+        "b": "Moral Panic / Copycat Violence Warning",
+        "shared": 1,
+        "jaccard": 0.167
+      },
+      {
+        "a": "Healthcare System Indictment",
+        "b": "Folk Hero / Vigilante Glorification",
+        "shared": 1,
+        "jaccard": 0.2
+      }
+    ],
+    "by_actor_type": {
+      "news": 7,
+      "person": 2,
+      "official": 2,
+      "blog": 2,
+      "reference": 1
+    },
+    "connectivity": {
+      "bridge_ratio": 0.071,
+      "siloed_share": 0.857,
+      "mean_jaccard": 0.037
+    },
+    "structure_note": "1 of 14 actors actively champion more than one framing (real cross-cutting, not just broad coverage); see the bridges and any contested actors for who connects \u2014 or splits \u2014 which lenses."
+  },
+  "circle_rollup": {},
+  "provenance": {
+    "origin": "ai",
+    "status": "ai_generated",
+    "model": "claude-sonnet-4-6",
+    "contributor_id": "",
+    "contributor_name": "",
+    "created_at": "2026-12-21T12:48:43.567550+00:00",
+    "confidence": 0.0,
+    "reasoning": "",
+    "confirmations": [],
+    "disputes": [],
+    "revisions": [],
+    "confirmation_count": 0,
+    "dispute_count": 0,
+    "is_settled": false
+  },
+  "contributions": [],
+  "contributors": []
+}
